@@ -1,0 +1,78 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <!-- Package identity. The publish pipeline packs internal/NuGet/DRIT.Xps.nuspec from the signed assemblies; these properties make a
+       package made from the project (dotnet pack) say the same. The CI build sets the version and the copyright year. -->
+  <PropertyGroup>
+    <PackageId>DRIT.Xps</PackageId>
+    <Title>DR-IT Xps</Title>
+    <Description>DRIT.Xps is a pure-managed .NET library for reading and writing XPS and OpenXPS packages. It exposes the package, its documents and fixed pages as a model, keeps what it does not interpret (parts, relationships, content types, the XML of the sequence and documents, the bytes of unchanged pages), reads untrusted files within limits, and has an experimental graphics layer for the content of a page.</Description>
+    <Authors>DR-IT Ltd.</Authors>
+    <Company>DR-IT Ltd.</Company>
+    <Copyright>Copyright (c) 2026 DR-IT Ltd.</Copyright>
+    <PackageTags>XPS;OpenXPS;XML-Paper-Specification;OPC;Packaging;FixedPage;Document</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/dritsoftware/DRIT.Xps</RepositoryUrl>
+  </PropertyGroup>
+
+  <!-- A build that is the same on every machine (the debug information is embedded: the package carries the signed assembly and its XML
+       documentation only). -->
+  <PropertyGroup>
+    <Deterministic>true</Deterministic>
+    <ContinuousIntegrationBuild Condition="'$(TF_BUILD)' == 'True'">true</ContinuousIntegrationBuild>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <!-- Every public member is documented (CS1591), and a warning is an error: that includes a known vulnerability in a dependency (NuGet audit,
+       NU1901-NU1904) and the public API analyzers below. -->
+  <PropertyGroup>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
+    <PackageReference Include="System.Memory" Version="4.6.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The package page shows the NuGet README, not the repository README (which links to files that are not in the package). -->
+    <None Include="..\internal\NuGet\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <!-- The public API is a contract. PublicAPI.Unshipped.txt lists every public type and member of the surface that has not been released yet
+       (the same on both target frameworks); a public member that is not listed is error RS0016, a listed member that is gone is RS0017. At the
+       first release the lines move to PublicAPI.Shipped.txt; from then on removing or changing one of them is a breaking change. -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="4.14.0" PrivateAssets="all" />
+    <AdditionalFiles Include="PublicAPI.Shipped.txt" />
+    <AdditionalFiles Include="PublicAPI.Unshipped.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="DRIT.Xps.UnitTests" />
+    <InternalsVisibleTo Include="DRIT.Xps.Rendering.UnitTests" />
+  </ItemGroup>
+
+  <!-- DRIT.Drawing draws the pages (namespace DRIT.Xps.Rendering). Only that folder uses it: the reader and writer do not (ArchitectureTests).
+       Local builds use the sibling project when it exists; Azure DevOps builds and a checkout without the sibling (the public repository) use the published package (the same switch as DRIT.Pdf). -->
+  <PropertyGroup>
+    <UsePackageReferenceOnPipeline Condition="'$(UsePackageReferenceOnPipeline)' == '' And ('$(TF_BUILD)' == 'True' Or !Exists('..\..\DRIT.Drawing\DRIT.Drawing\DRIT.Drawing.csproj'))">true</UsePackageReferenceOnPipeline>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(UsePackageReferenceOnPipeline)' != 'true'">
+    <ProjectReference Include="..\..\DRIT.Drawing\DRIT.Drawing\DRIT.Drawing.csproj" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(UsePackageReferenceOnPipeline)' == 'true'">
+    <PackageReference Include="DRIT.Drawing" Version="26.12.*" />
+  </ItemGroup>
+
+</Project>

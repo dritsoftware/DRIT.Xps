@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="MSTest.TestAdapter" Version="3.6.4" />
+    <PackageReference Include="MSTest.TestFramework" Version="3.6.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\DRIT.Xps\DRIT.Xps.csproj" />
+  </ItemGroup>
+
+  <!-- Golden signatures: text with the average colour of every square of a rendered page, compared with a tolerance (see GoldenImages; no image is committed).
+       They are copied next to the test assembly so the tests find them without knowing the source folder; DRIT_XPS_UPDATE_GOLDEN=1 rewrites them in the source folder. -->
+  <ItemGroup>
+    <None Include="Golden\**\*.golden.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- Test fonts (boxes of known size, made by Fonts/make_fonts.py): copied next to the test assembly. -->
+  <ItemGroup>
+    <None Include="Fonts\*.ttf;Fonts\*.otf;Fonts\*.ttc" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

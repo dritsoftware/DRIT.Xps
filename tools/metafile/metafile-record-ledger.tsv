@@ -1,0 +1,248 @@
+kind	code	name	reader	drawing_player	corpus_files	status	xps_mapping	diagnostic	note
+emf	1	EMR_HEADER	yes	yes	560	ignored			the header gives the frame and the reference device; it is not a drawing record
+emf	2	EMR_POLYBEZIER	yes	yes	0	exact			
+emf	3	EMR_POLYGON	yes	yes	5	exact			
+emf	4	EMR_POLYLINE	yes	yes	0	exact			
+emf	5	EMR_POLYBEZIERTO	yes	yes	2	exact			
+emf	6	EMR_POLYLINETO	yes	yes	0	exact			
+emf	7	EMR_POLYPOLYLINE	yes	yes	0	exact			
+emf	8	EMR_POLYPOLYGON	yes	yes	0	exact			
+emf	9	EMR_SETWINDOWEXTEX	yes	yes	65	exact			
+emf	10	EMR_SETWINDOWORGEX	yes	yes	326	exact			
+emf	11	EMR_SETVIEWPORTEXTEX	yes	yes	20	exact			
+emf	12	EMR_SETVIEWPORTORGEX	yes	yes	76	exact			
+emf	13	EMR_SETBRUSHORGEX	yes	yes	48	exact			
+emf	14	EMR_EOF	yes	yes	558	ignored			end of the metafile
+emf	15	EMR_SETPIXELV	yes	yes	6	exact			
+emf	16	EMR_SETMAPPERFLAGS	yes	yes	0	ignored			font mapper hint; the font is chosen by name
+emf	17	EMR_SETMAPMODE	yes	yes	36	exact			
+emf	18	EMR_SETBKMODE	yes	yes	361	exact			
+emf	19	EMR_SETPOLYFILLMODE	yes	yes	297	exact			
+emf	20	EMR_SETROP2	yes	yes	268	approximated		RasterOperationApproximated	copy, no-op, black and white are exact; the others draw as a copy
+emf	21	EMR_SETSTRETCHBLTMODE	yes	yes	97	exact			
+emf	22	EMR_SETTEXTALIGN	yes	yes	315	exact			
+emf	23	EMR_SETCOLORADJUSTMENT	yes	no	0	unsupported			read, not played
+emf	24	EMR_SETTEXTCOLOR	yes	yes	412	exact			
+emf	25	EMR_SETBKCOLOR	yes	yes	278	exact			
+emf	26	EMR_OFFSETCLIPRGN	yes	yes	0	exact			
+emf	27	EMR_MOVETOEX	yes	yes	376	exact			
+emf	28	EMR_SETMETARGN	yes	yes	74	ignored			the meta region is not kept; the clip stays as it is
+emf	29	EMR_EXCLUDECLIPRECT	yes	yes	17	exact			
+emf	30	EMR_INTERSECTCLIPRECT	yes	yes	319	exact			
+emf	31	EMR_SCALEVIEWPORTEXTEX	yes	yes	1	exact			
+emf	32	EMR_SCALEWINDOWEXTEX	yes	yes	0	exact			
+emf	33	EMR_SAVEDC	yes	yes	377	exact			
+emf	34	EMR_RESTOREDC	yes	yes	377	exact			
+emf	35	EMR_SETWORLDTRANSFORM	yes	yes	56	exact			
+emf	36	EMR_MODIFYWORLDTRANSFORM	yes	yes	435	exact			
+emf	37	EMR_SELECTOBJECT	yes	yes	549	exact			
+emf	38	EMR_CREATEPEN	yes	yes	176	exact			
+emf	39	EMR_CREATEBRUSHINDIRECT	yes	yes	509	exact			
+emf	40	EMR_DELETEOBJECT	yes	yes	345	exact			
+emf	41	EMR_ANGLEARC	yes	yes	0	exact			
+emf	42	EMR_ELLIPSE	yes	yes	11	exact			
+emf	43	EMR_RECTANGLE	yes	yes	41	exact			
+emf	44	EMR_ROUNDRECT	yes	yes	0	exact			
+emf	45	EMR_ARC	yes	yes	1	exact			
+emf	46	EMR_CHORD	yes	yes	0	exact			
+emf	47	EMR_PIE	yes	yes	6	exact			
+emf	48	EMR_SELECTPALETTE	yes	yes	20	ignored			colours are drawn as stored (RGB)
+emf	49	EMR_CREATEPALETTE	yes	yes	1	ignored			colours are drawn as stored (RGB)
+emf	50	EMR_SETPALETTEENTRIES	yes	yes	0	ignored			colours are drawn as stored (RGB)
+emf	51	EMR_RESIZEPALETTE	yes	yes	0	ignored			colours are drawn as stored (RGB)
+emf	52	EMR_REALIZEPALETTE	yes	yes	1	ignored			colours are drawn as stored (RGB)
+emf	53	EMR_EXTFLOODFILL	yes	yes	0	unsupported		FloodFillNotPlayed	needs the pixels of the surface
+emf	54	EMR_LINETO	yes	yes	346	exact			
+emf	55	EMR_ARCTO	yes	yes	0	exact			
+emf	56	EMR_POLYDRAW	yes	yes	0	exact			
+emf	57	EMR_SETARCDIRECTION	yes	yes	0	exact			
+emf	58	EMR_SETMITERLIMIT	yes	yes	51	ignored			the miter limit of the pen is not kept (a miter join is drawn with the default limit)
+emf	59	EMR_BEGINPATH	yes	yes	268	exact			
+emf	60	EMR_ENDPATH	yes	yes	268	exact			
+emf	61	EMR_CLOSEFIGURE	yes	yes	236	exact			
+emf	62	EMR_FILLPATH	yes	yes	222	exact			
+emf	63	EMR_STROKEANDFILLPATH	yes	yes	14	exact			
+emf	64	EMR_STROKEPATH	yes	yes	160	exact			
+emf	65	EMR_FLATTENPATH	yes	yes	0	ignored			paths are already made of flat segments and curves that the writers flatten
+emf	66	EMR_WIDENPATH	yes	yes	0	unsupported		WidenPathNotPlayed	the outline of a path is not made into a path
+emf	67	EMR_SELECTCLIPPATH	yes	yes	29	exact			
+emf	68	EMR_ABORTPATH	yes	yes	0	exact			
+emf	70	EMR_COMMENT	yes	yes	414	ignored			comments (EMF+ is dealt with by its own records); nothing is drawn
+emf	71	EMR_FILLRGN	yes	yes	0	exact			
+emf	72	EMR_FRAMERGN	yes	yes	0	exact			
+emf	73	EMR_INVERTRGN	yes	yes	0	approximated		RasterOperationApproximated	an inversion needs the destination pixels; not drawn
+emf	74	EMR_PAINTRGN	yes	yes	0	exact			
+emf	75	EMR_EXTSELECTCLIPRGN	yes	yes	302	exact			
+emf	76	EMR_BITBLT	yes	yes	423	approximated		RasterOperationApproximated	PATCOPY, BLACKNESS, WHITENESS and SRCCOPY are exact; AND, OR, XOR with the destination are approximated by transparent masks
+emf	77	EMR_STRETCHBLT	yes	yes	6	approximated		RasterOperationApproximated	as EMR_BITBLT
+emf	78	EMR_MASKBLT	yes	yes	0	unsupported		MaskedBitmapNotPlayed	a bitmap through a mask
+emf	79	EMR_PLGBLT	yes	yes	0	unsupported		MaskedBitmapNotPlayed	a bitmap into a parallelogram
+emf	80	EMR_SETDIBITSTODEVICE	yes	yes	0	approximated		RasterOperationApproximated	drawn as a copy
+emf	81	EMR_STRETCHDIBITS	yes	yes	92	approximated		RasterOperationApproximated	as EMR_BITBLT
+emf	82	EMR_EXTCREATEFONTINDIRECTW	yes	yes	357	exact			
+emf	83	EMR_EXTTEXTOUTA	yes	yes	0	approximated		GlyphIndexTextNotPlayed	as EMR_EXTTEXTOUTW
+emf	84	EMR_EXTTEXTOUTW	yes	yes	226	approximated		GlyphIndexTextNotPlayed	text is drawn with the font of the same name; text given as glyph indices is not drawn
+emf	85	EMR_POLYBEZIER16	yes	yes	69	exact			
+emf	86	EMR_POLYGON16	yes	yes	250	exact			
+emf	87	EMR_POLYLINE16	yes	yes	163	exact			
+emf	88	EMR_POLYBEZIERTO16	yes	yes	114	exact			
+emf	89	EMR_POLYLINETO16	yes	yes	63	exact			
+emf	90	EMR_POLYPOLYLINE16	yes	yes	75	exact			
+emf	91	EMR_POLYPOLYGON16	yes	yes	62	exact			
+emf	92	EMR_POLYDRAW16	yes	yes	0	exact			
+emf	93	EMR_CREATEMONOBRUSH	yes	yes	1	exact			
+emf	94	EMR_CREATEDIBPATTERNBRUSHPT	yes	yes	321	exact			
+emf	95	EMR_EXTCREATEPEN	yes	yes	398	exact			
+emf	96	EMR_POLYTEXTOUTA	yes	yes	0	approximated		GlyphIndexTextNotPlayed	as EMR_EXTTEXTOUTW
+emf	97	EMR_POLYTEXTOUTW	yes	yes	0	approximated		GlyphIndexTextNotPlayed	as EMR_EXTTEXTOUTW
+emf	98	EMR_SETICMMODE	yes	yes	280	ignored			colour management is not applied
+emf	99	EMR_CREATECOLORSPACE	yes	no	0	unsupported			read, not played
+emf	100	EMR_SETCOLORSPACE	yes	yes	0	ignored			colours are drawn as stored (RGB)
+emf	101	EMR_DELETECOLORSPACE	yes	yes	0	ignored			colours are drawn as stored (RGB)
+emf	102	EMR_GLSRECORD	yes	no	0	unsupported			read, not played
+emf	103	EMR_GLSBOUNDEDRECORD	yes	no	0	unsupported			read, not played
+emf	104	EMR_PIXELFORMAT	yes	no	0	unsupported			read, not played
+emf	105	EMR_DRAWESCAPE	yes	no	0	unsupported			read, not played
+emf	106	EMR_EXTESCAPE	yes	no	0	unsupported			read, not played
+emf	108	EMR_SMALLTEXTOUT	yes	yes	0	exact			
+emf	109	EMR_FORCEUFIMAPPING	yes	no	0	unsupported			read, not played
+emf	110	EMR_NAMEDESCAPE	yes	no	0	unsupported			read, not played
+emf	111	EMR_COLORCORRECTPALETTE	yes	no	0	unsupported			read, not played
+emf	112	EMR_SETICMPROFILEA	yes	no	0	unsupported			read, not played
+emf	113	EMR_SETICMPROFILEW	yes	no	0	unsupported			read, not played
+emf	114	EMR_ALPHABLEND	yes	yes	10	approximated		ConstantAlphaIgnored	per-pixel alpha is exact; a constant alpha below 255 is drawn opaque
+emf	115	EMR_SETLAYOUT	yes	yes	24	approximated		RightToLeftLayoutIgnored	mirroring is not applied
+emf	116	EMR_TRANSPARENTBLT	yes	yes	0	exact			
+emf	118	EMR_GRADIENTFILL	yes	yes	0	approximated		GradientApproximatedByAverageColor	drawn in the average colour of the vertices
+emf	119	EMR_SETLINKEDUFIS	yes	no	0	unsupported			read, not played
+emf	120	EMR_SETTEXTJUSTIFICATION	yes	yes	0	ignored			justification of text by break characters is not applied
+emf	121	EMR_COLORMATCHTOTARGETW	yes	no	0	unsupported			read, not played
+emf	122	EMR_CREATECOLORSPACEW	yes	no	0	unsupported			read, not played
+emf+	16385	EmfPlusHeader	yes	yes	379	exact			
+emf+	16386	EmfPlusEndOfFile	yes	yes	0	ignored			the end
+emf+	16387	EmfPlusComment	yes	yes	0	ignored			private data
+emf+	16388	EmfPlusGetDC	yes	yes	0	ignored			the EMF records that follow are played (by the EMF player) up to the next EMF+ record
+emf+	16389	EmfPlusMultiFormatStart	yes	no	0	unsupported		EmfPlusRecordNotPlayed	a file with several formats of the same picture is drawn from its EMF records
+emf+	16390	EmfPlusMultiFormatSection	yes	no	0	unsupported		EmfPlusRecordNotPlayed	as EmfPlusMultiFormatStart
+emf+	16391	EmfPlusMultiFormatEnd	yes	no	0	unsupported		EmfPlusRecordNotPlayed	as EmfPlusMultiFormatStart
+emf+	16392	EmfPlusObject	yes	yes	355	exact			
+emf+	16393	EmfPlusClear	yes	yes	56	exact			
+emf+	16394	EmfPlusFillRects	yes	yes	170	exact			
+emf+	16395	EmfPlusDrawRects	yes	yes	0	exact			
+emf+	16396	EmfPlusFillPolygon	yes	yes	0	exact			
+emf+	16397	EmfPlusDrawLines	yes	yes	1	exact			
+emf+	16398	EmfPlusFillEllipse	yes	yes	0	exact			
+emf+	16399	EmfPlusDrawEllipse	yes	yes	0	exact			
+emf+	16400	EmfPlusFillPie	yes	yes	1	exact			
+emf+	16401	EmfPlusDrawPie	yes	yes	0	exact			
+emf+	16402	EmfPlusDrawArc	yes	yes	0	exact			
+emf+	16403	EmfPlusFillRegion	yes	yes	0	exact			
+emf+	16404	EmfPlusFillPath	yes	yes	167	exact			
+emf+	16405	EmfPlusDrawPath	yes	yes	300	exact			
+emf+	16406	EmfPlusFillClosedCurve	yes	yes	0	exact			
+emf+	16407	EmfPlusDrawClosedCurve	yes	yes	0	exact			
+emf+	16408	EmfPlusDrawCurve	yes	yes	0	exact			
+emf+	16409	EmfPlusDrawBeziers	yes	yes	0	exact			
+emf+	16410	EmfPlusDrawImage	yes	yes	0	exact			
+emf+	16411	EmfPlusDrawImagePoints	yes	yes	82	approximated		NestedMetafileApproximated	a nested metafile is drawn into the box of the three points (a sheared or rotated parallelogram is not followed)
+emf+	16412	EmfPlusDrawString	yes	yes	17	exact			
+emf+	16413	EmfPlusSetRenderingOrigin	yes	yes	65	ignored			only the origin of dithered brushes
+emf+	16414	EmfPlusSetAntiAliasMode	yes	yes	378	exact			
+emf+	16415	EmfPlusSetTextRenderingHint	yes	yes	329	exact			
+emf+	16416	EmfPlusSetTextContrast	yes	yes	0	ignored			gamma of anti-aliased text: not modelled
+emf+	16417	EmfPlusSetInterpolationMode	yes	yes	377	exact			
+emf+	16418	EmfPlusSetPixelOffsetMode	yes	yes	378	exact			
+emf+	16419	EmfPlusSetCompositingMode	yes	yes	56	approximated		CompositingModeApproximated	source copy is drawn as source over
+emf+	16420	EmfPlusSetCompositingQuality	yes	yes	305	exact			
+emf+	16421	EmfPlusSave	yes	yes	289	exact			
+emf+	16422	EmfPlusRestore	yes	yes	289	exact			
+emf+	16423	EmfPlusBeginContainer	yes	yes	0	exact			
+emf+	16424	EmfPlusBeginContainerNoParams	yes	yes	0	exact			
+emf+	16425	EmfPlusEndContainer	yes	yes	0	exact			
+emf+	16426	EmfPlusSetWorldTransform	yes	yes	376	exact			
+emf+	16427	EmfPlusResetWorldTransform	yes	yes	29	exact			
+emf+	16428	EmfPlusMultiplyWorldTransform	yes	yes	22	exact			
+emf+	16429	EmfPlusTranslateWorldTransform	yes	yes	0	exact			
+emf+	16430	EmfPlusScaleWorldTransform	yes	yes	0	exact			
+emf+	16431	EmfPlusRotateWorldTransform	yes	yes	0	exact			
+emf+	16432	EmfPlusSetPageTransform	yes	yes	376	exact			
+emf+	16433	EmfPlusResetClip	yes	yes	0	exact			
+emf+	16434	EmfPlusSetClipRect	yes	yes	293	exact			
+emf+	16435	EmfPlusSetClipPath	yes	yes	38	exact			
+emf+	16436	EmfPlusSetClipRegion	yes	yes	309	exact			
+emf+	16437	EmfPlusOffsetClip	yes	yes	0	exact			
+emf+	16438	EmfPlusDrawDriverstring	yes	yes	0	approximated		GlyphIndexTextNotPlayed	characters are drawn one by one with the font of the same name; glyph indices and vertical text are not
+emf+	16439	EmfPlusStrokeFillPath	yes	no	0	unsupported		EmfPlusRecordNotPlayed	reserved in the specification
+emf+	16440	EmfPlusSerializableObject	yes	no	0	unsupported		EmfPlusRecordNotPlayed	image effects
+emf+	16441	EmfPlusSetTSGraphics	yes	no	0	unsupported		EmfPlusRecordNotPlayed	terminal services
+emf+	16442	EmfPlusSetTSClip	yes	no	0	unsupported		EmfPlusRecordNotPlayed	terminal services
+wmf	0	META_EOF	yes	yes	111	ignored			end of the metafile
+wmf	30	META_SAVEDC	yes	yes	40	exact			
+wmf	53	META_REALIZEPALETTE	yes	yes	9	ignored			colours are drawn as stored (RGB)
+wmf	55	META_SETPALENTRIES	yes	yes	0	ignored			colours are drawn as stored (RGB)
+wmf	247	META_CREATEPALETTE	yes	yes	11	ignored			colours are drawn as stored (RGB); the record takes a slot of the object table
+wmf	258	META_SETBKMODE	yes	yes	90	exact			
+wmf	259	META_SETMAPMODE	yes	yes	48	exact			
+wmf	260	META_SETROP2	yes	yes	41	approximated		RasterOperationApproximated	copy, no-op, black and white are exact; the others draw as a copy
+wmf	261	META_SETRELABS	yes	yes	4	ignored			obsolete (the relative/absolute mode is not used by any record)
+wmf	262	META_SETPOLYFILLMODE	yes	yes	26	exact			
+wmf	263	META_SETSTRETCHBLTMODE	yes	yes	20	exact			
+wmf	264	META_SETTEXTCHAREXTRA	yes	yes	6	exact			
+wmf	295	META_RESTOREDC	yes	yes	40	exact			
+wmf	298	META_INVERTREGION	yes	yes	0	approximated		RasterOperationApproximated	an inversion needs the destination pixels; not drawn
+wmf	299	META_PAINTREGION	yes	yes	0	exact			
+wmf	300	META_SELECTCLIPREGION	yes	yes	7	exact			
+wmf	301	META_SELECTOBJECT	yes	yes	104	exact			
+wmf	302	META_SETTEXTALIGN	yes	yes	82	exact			
+wmf	313	META_RESIZEPALETTE	yes	yes	0	ignored			colours are drawn as stored (RGB)
+wmf	322	META_DIBCREATEPATTERNBRUSH	yes	yes	10	exact			
+wmf	329	META_SETLAYOUT	yes	yes	0	ignored			right-to-left layout is not applied
+wmf	496	META_DELETEOBJECT	yes	yes	81	exact			
+wmf	505	META_CREATEPATTERNBRUSH	yes	yes	0	approximated		PatternBrushApproximated	monochrome patterns are exact; the others are drawn in grey
+wmf	513	META_SETBKCOLOR	yes	yes	78	exact			
+wmf	521	META_SETTEXTCOLOR	yes	yes	84	exact			
+wmf	522	META_SETTEXTJUSTIFICATION	yes	yes	14	ignored			justification of text by break characters is not applied
+wmf	523	META_SETWINDOWORG	yes	yes	111	exact			
+wmf	524	META_SETWINDOWEXT	yes	yes	112	exact			
+wmf	525	META_SETVIEWPORTORG	yes	yes	0	exact			
+wmf	526	META_SETVIEWPORTEXT	yes	yes	0	exact			
+wmf	527	META_OFFSETWINDOWORG	yes	yes	0	exact			
+wmf	529	META_OFFSETVIEWPORTORG	yes	yes	0	exact			
+wmf	531	META_LINETO	yes	yes	40	exact			
+wmf	532	META_MOVETO	yes	yes	50	exact			
+wmf	544	META_OFFSETCLIPRGN	yes	yes	0	exact			
+wmf	552	META_FILLREGION	yes	yes	0	exact			
+wmf	561	META_SETMAPPERFLAGS	yes	yes	6	ignored			font mapper hint; the font is chosen by name
+wmf	564	META_SELECTPALETTE	yes	yes	11	ignored			colours are drawn as stored (RGB)
+wmf	762	META_CREATEPENINDIRECT	yes	yes	72	exact			
+wmf	763	META_CREATEFONTINDIRECT	yes	yes	80	exact			
+wmf	764	META_CREATEBRUSHINDIRECT	yes	yes	67	exact			
+wmf	804	META_POLYGON	yes	yes	49	exact			
+wmf	805	META_POLYLINE	yes	yes	20	exact			
+wmf	1040	META_SCALEWINDOWEXT	yes	yes	0	exact			
+wmf	1042	META_SCALEVIEWPORTEXT	yes	yes	5	exact			
+wmf	1045	META_EXCLUDECLIPRECT	yes	yes	8	exact			
+wmf	1046	META_INTERSECTCLIPRECT	yes	yes	28	exact			
+wmf	1048	META_ELLIPSE	yes	yes	4	exact			
+wmf	1049	META_FLOODFILL	yes	yes	0	unsupported		FloodFillNotPlayed	needs the pixels of the surface
+wmf	1051	META_RECTANGLE	yes	yes	22	exact			
+wmf	1055	META_SETPIXEL	yes	yes	3	exact			
+wmf	1065	META_FRAMEREGION	yes	yes	0	exact			
+wmf	1078	META_ANIMATEPALETTE	yes	yes	0	ignored			colours are drawn as stored (RGB)
+wmf	1313	META_TEXTOUT	yes	yes	13	exact			
+wmf	1336	META_POLYPOLYGON	yes	yes	4	exact			
+wmf	1352	META_EXTFLOODFILL	yes	yes	0	unsupported		FloodFillNotPlayed	needs the pixels of the surface
+wmf	1564	META_ROUNDRECT	yes	yes	0	exact			
+wmf	1565	META_PATBLT	yes	yes	17	approximated		RasterOperationApproximated	PATCOPY, BLACKNESS and WHITENESS are exact; the others are not drawn
+wmf	1574	META_ESCAPE	yes	yes	68	ignored			escapes (printer, PostScript, comments) do not draw
+wmf	1791	META_CREATEREGION	yes	yes	0	exact			
+wmf	2071	META_ARC	yes	yes	2	exact			
+wmf	2074	META_PIE	yes	yes	2	exact			
+wmf	2096	META_CHORD	yes	yes	0	exact			
+wmf	2338	META_BITBLT	yes	yes	0	unsupported		DeviceBitmapNotPlayed	the source is a device bitmap, not a DIB
+wmf	2368	META_DIBBITBLT	yes	yes	5	approximated		RasterOperationApproximated	as EMR_BITBLT
+wmf	2610	META_EXTTEXTOUT	yes	yes	61	exact			
+wmf	2851	META_STRETCHBLT	yes	yes	0	unsupported		DeviceBitmapNotPlayed	the source is a device bitmap, not a DIB
+wmf	2881	META_DIBSTRETCHBLT	yes	yes	21	approximated		RasterOperationApproximated	as EMR_BITBLT
+wmf	3379	META_SETDIBTODEV	yes	yes	0	approximated		RasterOperationApproximated	drawn as a copy
+wmf	3907	META_STRETCHDIB	yes	yes	4	approximated		RasterOperationApproximated	as EMR_BITBLT

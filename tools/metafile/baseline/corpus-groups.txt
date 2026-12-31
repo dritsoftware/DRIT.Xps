@@ -1,0 +1,10 @@
+# The groups of the corpus of the first baseline (2026-12-23), as the names given to collect.py; --max-per-signature 3.
+# The folders are on the maintainers' machines (third-party samples that are not redistributed); the descriptions say what each group is.
+poi=Apache POI test data (metafiles of the test-data folder)
+zint=metafiles of the zint barcode library's backend tests
+excel=metafiles of charts and drawings saved by Excel
+excel-styles=metafiles of formatted charts saved by Excel
+excel-3d=metafiles of 3-D charts saved by Excel
+drit-spreadsheet=metafiles written by a chart writer of the maintainers for the same drawings
+powerpoint=metafiles from PowerPoint presentations
+libreoffice=metafiles from the LibreOffice test-files archive

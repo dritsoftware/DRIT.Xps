@@ -1,0 +1,71 @@
+{
+  "metadata": [
+    {
+      "src": [
+        {
+          "src": "../",
+          "files": [
+            "DRIT.Xps/DRIT.Xps.csproj"
+          ],
+          "exclude": [
+            "**/bin/**",
+            "**/obj/**",
+            "_site/**"
+          ]
+        }
+      ],
+      "dest": "api",
+      "disableGitFeatures": true,
+      "disableDefaultFilter": false
+    }
+  ],
+  "build": {
+    "content": [
+      {
+        "files": [
+          "api/**.yml"
+        ]
+      },
+      {
+        "src": "api-landing",
+        "files": [
+          "index.md"
+        ],
+        "dest": "api"
+      },
+      {
+        "files": [
+          "toc.yml",
+          "*.md",
+          "examples/**.md",
+          "handbook/**.md"
+        ]
+      }
+    ],
+    "resource": [
+      {
+        "files": [
+          "images/**"
+        ]
+      }
+    ],
+    "globalMetadata": {
+      "_dritProductName": "DRIT.Xps",
+      "_dritProductPage": "/drit-xps/",
+      "_dritDocsRoot": "/docs/netxps/",
+      "_dritDocsHub": "/docs/index.html",
+      "_dritExamples": "/docs/netxps/examples/index.html",
+      "_dritApi": "/docs/netxps/api/index.html"
+    },
+    "dest": "_site",
+    "template": [
+      "templates/default"
+    ],
+    "markdownEngineName": "markdig",
+    "sitemap": {
+      "baseUrl": "https://www.dritsoftware.com/docs/netxps",
+      "priority": 0.5,
+      "changefreq": "monthly"
+    }
+  }
+}

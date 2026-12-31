@@ -1,0 +1,11 @@
+{
+  "sample": "with-custom-part.xps",
+  "category": "unknown-parts",
+  "documents": 1,
+  "pages": 1,
+  "unknownParts": 1,
+  "expectedUnknownPartKeys": [
+    "/Custom/info.xml"
+  ],
+  "expectedDiagnosticsContains": []
+}

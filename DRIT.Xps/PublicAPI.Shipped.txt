@@ -1,0 +1,695 @@
+#nullable enable
+const DRIT.Xps.XpsContentTypes.CoreProperties = "application/vnd.openxmlformats-package.core-properties+xml" -> string!
+const DRIT.Xps.XpsContentTypes.DocumentStructure = "application/vnd.ms-package.xps-documentstructure+xml" -> string!
+const DRIT.Xps.XpsContentTypes.FixedDocument = "application/vnd.ms-package.xps-fixeddocument+xml" -> string!
+const DRIT.Xps.XpsContentTypes.FixedDocumentSequence = "application/vnd.ms-package.xps-fixeddocumentsequence+xml" -> string!
+const DRIT.Xps.XpsContentTypes.FixedPage = "application/vnd.ms-package.xps-fixedpage+xml" -> string!
+const DRIT.Xps.XpsContentTypes.IccProfile = "application/vnd.ms-color.iccprofile" -> string!
+const DRIT.Xps.XpsContentTypes.Jpeg = "image/jpeg" -> string!
+const DRIT.Xps.XpsContentTypes.JpegXr = "image/vnd.ms-photo" -> string!
+const DRIT.Xps.XpsContentTypes.ObfuscatedFont = "application/vnd.ms-package.obfuscated-opentype" -> string!
+const DRIT.Xps.XpsContentTypes.Png = "image/png" -> string!
+const DRIT.Xps.XpsContentTypes.PrintTicket = "application/vnd.ms-printing.printticket+xml" -> string!
+const DRIT.Xps.XpsContentTypes.Relationships = "application/vnd.openxmlformats-package.relationships+xml" -> string!
+const DRIT.Xps.XpsContentTypes.ResourceDictionary = "application/vnd.ms-package.xps-resourcedictionary+xml" -> string!
+const DRIT.Xps.XpsContentTypes.StoryFragments = "application/vnd.ms-package.xps-storyfragments+xml" -> string!
+const DRIT.Xps.XpsContentTypes.Tiff = "image/tiff" -> string!
+const DRIT.Xps.XpsRelationshipTypes.CoreProperties = "http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" -> string!
+const DRIT.Xps.XpsRelationshipTypes.DigitalSignatureOrigin = "http://schemas.openxmlformats.org/package/2006/relationships/digital-signature/origin" -> string!
+const DRIT.Xps.XpsRelationshipTypes.DiscardControl = "http://schemas.microsoft.com/xps/2005/06/discard-control" -> string!
+const DRIT.Xps.XpsRelationshipTypes.DocumentStructure = "http://schemas.microsoft.com/xps/2005/06/documentstructure" -> string!
+const DRIT.Xps.XpsRelationshipTypes.FixedRepresentation = "http://schemas.microsoft.com/xps/2005/06/fixedrepresentation" -> string!
+const DRIT.Xps.XpsRelationshipTypes.OpenXpsFixedRepresentation = "http://schemas.openxps.org/oxps/v1.0/fixedrepresentation" -> string!
+const DRIT.Xps.XpsRelationshipTypes.OpenXpsPrintTicket = "http://schemas.openxps.org/oxps/v1.0/printticket" -> string!
+const DRIT.Xps.XpsRelationshipTypes.OpenXpsRequiredResource = "http://schemas.openxps.org/oxps/v1.0/required-resource" -> string!
+const DRIT.Xps.XpsRelationshipTypes.PrintTicket = "http://schemas.microsoft.com/xps/2005/06/printticket" -> string!
+const DRIT.Xps.XpsRelationshipTypes.RequiredResource = "http://schemas.microsoft.com/xps/2005/06/required-resource" -> string!
+const DRIT.Xps.XpsRelationshipTypes.RestrictedFont = "http://schemas.microsoft.com/xps/2005/06/restricted-font" -> string!
+const DRIT.Xps.XpsRelationshipTypes.SignatureDefinitions = "http://schemas.microsoft.com/xps/2005/06/signature-definitions" -> string!
+const DRIT.Xps.XpsRelationshipTypes.StoryFragments = "http://schemas.microsoft.com/xps/2005/06/storyfragments" -> string!
+const DRIT.Xps.XpsRelationshipTypes.Thumbnail = "http://schemas.openxmlformats.org/package/2006/relationships/metadata/thumbnail" -> string!
+DRIT.Xps.Model.Graphics.XpsArcSegment
+DRIT.Xps.Model.Graphics.XpsArcSegment.IsLargeArc.get -> bool
+DRIT.Xps.Model.Graphics.XpsArcSegment.IsLargeArc.set -> void
+DRIT.Xps.Model.Graphics.XpsArcSegment.Point.get -> DRIT.Xps.Model.Graphics.XpsPoint
+DRIT.Xps.Model.Graphics.XpsArcSegment.Point.set -> void
+DRIT.Xps.Model.Graphics.XpsArcSegment.RotationAngle.get -> double
+DRIT.Xps.Model.Graphics.XpsArcSegment.RotationAngle.set -> void
+DRIT.Xps.Model.Graphics.XpsArcSegment.Size.get -> DRIT.Xps.Model.Graphics.XpsSize
+DRIT.Xps.Model.Graphics.XpsArcSegment.Size.set -> void
+DRIT.Xps.Model.Graphics.XpsArcSegment.SweepDirection.get -> DRIT.Xps.Model.Graphics.XpsSweepDirection
+DRIT.Xps.Model.Graphics.XpsArcSegment.SweepDirection.set -> void
+DRIT.Xps.Model.Graphics.XpsArcSegment.XpsArcSegment() -> void
+DRIT.Xps.Model.Graphics.XpsBrush
+DRIT.Xps.Model.Graphics.XpsBrush.Opacity.get -> double
+DRIT.Xps.Model.Graphics.XpsBrush.Opacity.set -> void
+DRIT.Xps.Model.Graphics.XpsBrush.XpsBrush() -> void
+DRIT.Xps.Model.Graphics.XpsBrushMappingMode
+DRIT.Xps.Model.Graphics.XpsBrushMappingMode.Absolute = 0 -> DRIT.Xps.Model.Graphics.XpsBrushMappingMode
+DRIT.Xps.Model.Graphics.XpsCanvasNode
+DRIT.Xps.Model.Graphics.XpsCanvasNode.Children.get -> System.Collections.Generic.IList<DRIT.Xps.Model.Graphics.XpsVisualNode!>!
+DRIT.Xps.Model.Graphics.XpsCanvasNode.Resources.get -> DRIT.Xps.Model.Graphics.XpsResourceDictionary?
+DRIT.Xps.Model.Graphics.XpsCanvasNode.Resources.set -> void
+DRIT.Xps.Model.Graphics.XpsCanvasNode.SnapsToDevicePixels.get -> bool
+DRIT.Xps.Model.Graphics.XpsCanvasNode.SnapsToDevicePixels.set -> void
+DRIT.Xps.Model.Graphics.XpsCanvasNode.Uid.get -> string?
+DRIT.Xps.Model.Graphics.XpsCanvasNode.Uid.set -> void
+DRIT.Xps.Model.Graphics.XpsCanvasNode.XpsCanvasNode() -> void
+DRIT.Xps.Model.Graphics.XpsColor
+DRIT.Xps.Model.Graphics.XpsColor.A.get -> float
+DRIT.Xps.Model.Graphics.XpsColor.B.get -> float
+DRIT.Xps.Model.Graphics.XpsColor.Channels.get -> System.Collections.Generic.IReadOnlyList<float>?
+DRIT.Xps.Model.Graphics.XpsColor.ColorSpace.get -> DRIT.Xps.Model.Graphics.XpsColorSpace
+DRIT.Xps.Model.Graphics.XpsColor.Equals(DRIT.Xps.Model.Graphics.XpsColor other) -> bool
+DRIT.Xps.Model.Graphics.XpsColor.G.get -> float
+DRIT.Xps.Model.Graphics.XpsColor.ProfileUri.get -> string?
+DRIT.Xps.Model.Graphics.XpsColor.R.get -> float
+DRIT.Xps.Model.Graphics.XpsColor.XpsColor() -> void
+DRIT.Xps.Model.Graphics.XpsColorInterpolationMode
+DRIT.Xps.Model.Graphics.XpsColorInterpolationMode.ScRgbLinearInterpolation = 0 -> DRIT.Xps.Model.Graphics.XpsColorInterpolationMode
+DRIT.Xps.Model.Graphics.XpsColorInterpolationMode.SRgbLinearInterpolation = 1 -> DRIT.Xps.Model.Graphics.XpsColorInterpolationMode
+DRIT.Xps.Model.Graphics.XpsColorSpace
+DRIT.Xps.Model.Graphics.XpsColorSpace.Context = 2 -> DRIT.Xps.Model.Graphics.XpsColorSpace
+DRIT.Xps.Model.Graphics.XpsColorSpace.ScRgb = 1 -> DRIT.Xps.Model.Graphics.XpsColorSpace
+DRIT.Xps.Model.Graphics.XpsColorSpace.SRgb = 0 -> DRIT.Xps.Model.Graphics.XpsColorSpace
+DRIT.Xps.Model.Graphics.XpsDashCap
+DRIT.Xps.Model.Graphics.XpsDashCap.Flat = 0 -> DRIT.Xps.Model.Graphics.XpsDashCap
+DRIT.Xps.Model.Graphics.XpsDashCap.Round = 1 -> DRIT.Xps.Model.Graphics.XpsDashCap
+DRIT.Xps.Model.Graphics.XpsDashCap.Square = 2 -> DRIT.Xps.Model.Graphics.XpsDashCap
+DRIT.Xps.Model.Graphics.XpsDashCap.Triangle = 3 -> DRIT.Xps.Model.Graphics.XpsDashCap
+DRIT.Xps.Model.Graphics.XpsFillRule
+DRIT.Xps.Model.Graphics.XpsFillRule.EvenOdd = 1 -> DRIT.Xps.Model.Graphics.XpsFillRule
+DRIT.Xps.Model.Graphics.XpsFillRule.NonZero = 0 -> DRIT.Xps.Model.Graphics.XpsFillRule
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.BleedBox.get -> DRIT.Xps.Model.Graphics.XpsRect?
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.BleedBox.set -> void
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.Children.get -> System.Collections.Generic.IList<DRIT.Xps.Model.Graphics.XpsVisualNode!>!
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.ContentBox.get -> DRIT.Xps.Model.Graphics.XpsRect?
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.ContentBox.set -> void
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.Height.get -> double
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.Height.set -> void
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.Language.get -> string?
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.Language.set -> void
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.NavigateUri.get -> string?
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.NavigateUri.set -> void
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.Resources.get -> DRIT.Xps.Model.Graphics.XpsResourceDictionary?
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.Resources.set -> void
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.Width.get -> double
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.Width.set -> void
+DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree.XpsFixedPageVisualTree() -> void
+DRIT.Xps.Model.Graphics.XpsGlyphsNode
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.BidiLevel.get -> int
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.BidiLevel.set -> void
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.Fill.get -> DRIT.Xps.Model.Graphics.XpsBrush?
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.Fill.set -> void
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.FontRenderingEmSize.get -> double
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.FontRenderingEmSize.set -> void
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.FontUri.get -> string!
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.FontUri.set -> void
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.Indices.get -> string?
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.Indices.set -> void
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.IsSideways.get -> bool
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.IsSideways.set -> void
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.Language.get -> string?
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.Language.set -> void
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.OriginX.get -> double
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.OriginX.set -> void
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.OriginY.get -> double
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.OriginY.set -> void
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.StyleSimulations.get -> DRIT.Xps.Model.Graphics.XpsStyleSimulations
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.StyleSimulations.set -> void
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.UnicodeString.get -> string?
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.UnicodeString.set -> void
+DRIT.Xps.Model.Graphics.XpsGlyphsNode.XpsGlyphsNode() -> void
+DRIT.Xps.Model.Graphics.XpsGradientBrush
+DRIT.Xps.Model.Graphics.XpsGradientBrush.ColorInterpolationMode.get -> DRIT.Xps.Model.Graphics.XpsColorInterpolationMode
+DRIT.Xps.Model.Graphics.XpsGradientBrush.ColorInterpolationMode.set -> void
+DRIT.Xps.Model.Graphics.XpsGradientBrush.GradientStops.get -> System.Collections.Generic.IList<DRIT.Xps.Model.Graphics.XpsGradientStop!>!
+DRIT.Xps.Model.Graphics.XpsGradientBrush.MappingMode.get -> DRIT.Xps.Model.Graphics.XpsBrushMappingMode
+DRIT.Xps.Model.Graphics.XpsGradientBrush.MappingMode.set -> void
+DRIT.Xps.Model.Graphics.XpsGradientBrush.SpreadMethod.get -> DRIT.Xps.Model.Graphics.XpsSpreadMethod
+DRIT.Xps.Model.Graphics.XpsGradientBrush.SpreadMethod.set -> void
+DRIT.Xps.Model.Graphics.XpsGradientBrush.Transform.get -> DRIT.Xps.Model.Graphics.XpsMatrixTransform?
+DRIT.Xps.Model.Graphics.XpsGradientBrush.Transform.set -> void
+DRIT.Xps.Model.Graphics.XpsGradientBrush.XpsGradientBrush() -> void
+DRIT.Xps.Model.Graphics.XpsGradientStop
+DRIT.Xps.Model.Graphics.XpsGradientStop.Color.get -> DRIT.Xps.Model.Graphics.XpsColor
+DRIT.Xps.Model.Graphics.XpsGradientStop.Color.set -> void
+DRIT.Xps.Model.Graphics.XpsGradientStop.Offset.get -> double
+DRIT.Xps.Model.Graphics.XpsGradientStop.Offset.set -> void
+DRIT.Xps.Model.Graphics.XpsGradientStop.XpsGradientStop() -> void
+DRIT.Xps.Model.Graphics.XpsImageBrush
+DRIT.Xps.Model.Graphics.XpsImageBrush.ImageSource.get -> string!
+DRIT.Xps.Model.Graphics.XpsImageBrush.ImageSource.set -> void
+DRIT.Xps.Model.Graphics.XpsImageBrush.TileMode.get -> DRIT.Xps.Model.Graphics.XpsTileMode
+DRIT.Xps.Model.Graphics.XpsImageBrush.TileMode.set -> void
+DRIT.Xps.Model.Graphics.XpsImageBrush.Transform.get -> DRIT.Xps.Model.Graphics.XpsMatrixTransform?
+DRIT.Xps.Model.Graphics.XpsImageBrush.Transform.set -> void
+DRIT.Xps.Model.Graphics.XpsImageBrush.Viewbox.get -> DRIT.Xps.Model.Graphics.XpsRect
+DRIT.Xps.Model.Graphics.XpsImageBrush.Viewbox.set -> void
+DRIT.Xps.Model.Graphics.XpsImageBrush.ViewboxUnits.get -> DRIT.Xps.Model.Graphics.XpsViewboxUnits
+DRIT.Xps.Model.Graphics.XpsImageBrush.ViewboxUnits.set -> void
+DRIT.Xps.Model.Graphics.XpsImageBrush.Viewport.get -> DRIT.Xps.Model.Graphics.XpsRect
+DRIT.Xps.Model.Graphics.XpsImageBrush.Viewport.set -> void
+DRIT.Xps.Model.Graphics.XpsImageBrush.ViewportUnits.get -> DRIT.Xps.Model.Graphics.XpsBrushMappingMode
+DRIT.Xps.Model.Graphics.XpsImageBrush.ViewportUnits.set -> void
+DRIT.Xps.Model.Graphics.XpsImageBrush.XpsImageBrush() -> void
+DRIT.Xps.Model.Graphics.XpsLinearGradientBrush
+DRIT.Xps.Model.Graphics.XpsLinearGradientBrush.EndPoint.get -> DRIT.Xps.Model.Graphics.XpsPoint
+DRIT.Xps.Model.Graphics.XpsLinearGradientBrush.EndPoint.set -> void
+DRIT.Xps.Model.Graphics.XpsLinearGradientBrush.StartPoint.get -> DRIT.Xps.Model.Graphics.XpsPoint
+DRIT.Xps.Model.Graphics.XpsLinearGradientBrush.StartPoint.set -> void
+DRIT.Xps.Model.Graphics.XpsLinearGradientBrush.XpsLinearGradientBrush() -> void
+DRIT.Xps.Model.Graphics.XpsLineCap
+DRIT.Xps.Model.Graphics.XpsLineCap.Flat = 0 -> DRIT.Xps.Model.Graphics.XpsLineCap
+DRIT.Xps.Model.Graphics.XpsLineCap.Round = 1 -> DRIT.Xps.Model.Graphics.XpsLineCap
+DRIT.Xps.Model.Graphics.XpsLineCap.Square = 2 -> DRIT.Xps.Model.Graphics.XpsLineCap
+DRIT.Xps.Model.Graphics.XpsLineCap.Triangle = 3 -> DRIT.Xps.Model.Graphics.XpsLineCap
+DRIT.Xps.Model.Graphics.XpsLineJoin
+DRIT.Xps.Model.Graphics.XpsLineJoin.Bevel = 1 -> DRIT.Xps.Model.Graphics.XpsLineJoin
+DRIT.Xps.Model.Graphics.XpsLineJoin.Miter = 0 -> DRIT.Xps.Model.Graphics.XpsLineJoin
+DRIT.Xps.Model.Graphics.XpsLineJoin.Round = 2 -> DRIT.Xps.Model.Graphics.XpsLineJoin
+DRIT.Xps.Model.Graphics.XpsMatrix
+DRIT.Xps.Model.Graphics.XpsMatrix.DX.get -> double
+DRIT.Xps.Model.Graphics.XpsMatrix.DY.get -> double
+DRIT.Xps.Model.Graphics.XpsMatrix.Equals(DRIT.Xps.Model.Graphics.XpsMatrix o) -> bool
+DRIT.Xps.Model.Graphics.XpsMatrix.IsIdentity.get -> bool
+DRIT.Xps.Model.Graphics.XpsMatrix.M11.get -> double
+DRIT.Xps.Model.Graphics.XpsMatrix.M12.get -> double
+DRIT.Xps.Model.Graphics.XpsMatrix.M21.get -> double
+DRIT.Xps.Model.Graphics.XpsMatrix.M22.get -> double
+DRIT.Xps.Model.Graphics.XpsMatrix.XpsMatrix() -> void
+DRIT.Xps.Model.Graphics.XpsMatrix.XpsMatrix(double m11, double m12, double m21, double m22, double dx, double dy) -> void
+DRIT.Xps.Model.Graphics.XpsMatrixTransform
+DRIT.Xps.Model.Graphics.XpsMatrixTransform.Matrix.get -> DRIT.Xps.Model.Graphics.XpsMatrix
+DRIT.Xps.Model.Graphics.XpsMatrixTransform.Matrix.set -> void
+DRIT.Xps.Model.Graphics.XpsMatrixTransform.XpsMatrixTransform() -> void
+DRIT.Xps.Model.Graphics.XpsPathFigure
+DRIT.Xps.Model.Graphics.XpsPathFigure.IsClosed.get -> bool
+DRIT.Xps.Model.Graphics.XpsPathFigure.IsClosed.set -> void
+DRIT.Xps.Model.Graphics.XpsPathFigure.IsFilled.get -> bool
+DRIT.Xps.Model.Graphics.XpsPathFigure.IsFilled.set -> void
+DRIT.Xps.Model.Graphics.XpsPathFigure.Segments.get -> System.Collections.Generic.IList<DRIT.Xps.Model.Graphics.XpsPathSegment!>!
+DRIT.Xps.Model.Graphics.XpsPathFigure.StartPoint.get -> DRIT.Xps.Model.Graphics.XpsPoint
+DRIT.Xps.Model.Graphics.XpsPathFigure.StartPoint.set -> void
+DRIT.Xps.Model.Graphics.XpsPathFigure.XpsPathFigure() -> void
+DRIT.Xps.Model.Graphics.XpsPathGeometry
+DRIT.Xps.Model.Graphics.XpsPathGeometry.Figures.get -> System.Collections.Generic.IList<DRIT.Xps.Model.Graphics.XpsPathFigure!>!
+DRIT.Xps.Model.Graphics.XpsPathGeometry.FillRule.get -> DRIT.Xps.Model.Graphics.XpsFillRule
+DRIT.Xps.Model.Graphics.XpsPathGeometry.FillRule.set -> void
+DRIT.Xps.Model.Graphics.XpsPathGeometry.Transform.get -> DRIT.Xps.Model.Graphics.XpsMatrixTransform?
+DRIT.Xps.Model.Graphics.XpsPathGeometry.Transform.set -> void
+DRIT.Xps.Model.Graphics.XpsPathGeometry.XpsPathGeometry() -> void
+DRIT.Xps.Model.Graphics.XpsPathNode
+DRIT.Xps.Model.Graphics.XpsPathNode.Data.get -> DRIT.Xps.Model.Graphics.XpsPathGeometry?
+DRIT.Xps.Model.Graphics.XpsPathNode.Data.set -> void
+DRIT.Xps.Model.Graphics.XpsPathNode.Fill.get -> DRIT.Xps.Model.Graphics.XpsBrush?
+DRIT.Xps.Model.Graphics.XpsPathNode.Fill.set -> void
+DRIT.Xps.Model.Graphics.XpsPathNode.SnapsToDevicePixels.get -> bool
+DRIT.Xps.Model.Graphics.XpsPathNode.SnapsToDevicePixels.set -> void
+DRIT.Xps.Model.Graphics.XpsPathNode.Stroke.get -> DRIT.Xps.Model.Graphics.XpsBrush?
+DRIT.Xps.Model.Graphics.XpsPathNode.Stroke.set -> void
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeDashArray.get -> System.Collections.Generic.IReadOnlyList<double>?
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeDashArray.set -> void
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeDashCap.get -> DRIT.Xps.Model.Graphics.XpsDashCap
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeDashCap.set -> void
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeDashOffset.get -> double
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeDashOffset.set -> void
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeEndLineCap.get -> DRIT.Xps.Model.Graphics.XpsLineCap
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeEndLineCap.set -> void
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeLineJoin.get -> DRIT.Xps.Model.Graphics.XpsLineJoin
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeLineJoin.set -> void
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeMiterLimit.get -> double
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeMiterLimit.set -> void
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeStartLineCap.get -> DRIT.Xps.Model.Graphics.XpsLineCap
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeStartLineCap.set -> void
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeThickness.get -> double
+DRIT.Xps.Model.Graphics.XpsPathNode.StrokeThickness.set -> void
+DRIT.Xps.Model.Graphics.XpsPathNode.XpsPathNode() -> void
+DRIT.Xps.Model.Graphics.XpsPathSegment
+DRIT.Xps.Model.Graphics.XpsPathSegment.IsStroked.get -> bool
+DRIT.Xps.Model.Graphics.XpsPathSegment.IsStroked.set -> void
+DRIT.Xps.Model.Graphics.XpsPathSegment.XpsPathSegment() -> void
+DRIT.Xps.Model.Graphics.XpsPoint
+DRIT.Xps.Model.Graphics.XpsPoint.Equals(DRIT.Xps.Model.Graphics.XpsPoint other) -> bool
+DRIT.Xps.Model.Graphics.XpsPoint.X.get -> double
+DRIT.Xps.Model.Graphics.XpsPoint.XpsPoint() -> void
+DRIT.Xps.Model.Graphics.XpsPoint.XpsPoint(double x, double y) -> void
+DRIT.Xps.Model.Graphics.XpsPoint.Y.get -> double
+DRIT.Xps.Model.Graphics.XpsPolyBezierSegment
+DRIT.Xps.Model.Graphics.XpsPolyBezierSegment.Points.get -> System.Collections.Generic.IReadOnlyList<DRIT.Xps.Model.Graphics.XpsPoint>!
+DRIT.Xps.Model.Graphics.XpsPolyBezierSegment.Points.set -> void
+DRIT.Xps.Model.Graphics.XpsPolyBezierSegment.XpsPolyBezierSegment() -> void
+DRIT.Xps.Model.Graphics.XpsPolyLineSegment
+DRIT.Xps.Model.Graphics.XpsPolyLineSegment.Points.get -> System.Collections.Generic.IReadOnlyList<DRIT.Xps.Model.Graphics.XpsPoint>!
+DRIT.Xps.Model.Graphics.XpsPolyLineSegment.Points.set -> void
+DRIT.Xps.Model.Graphics.XpsPolyLineSegment.XpsPolyLineSegment() -> void
+DRIT.Xps.Model.Graphics.XpsPolyQuadraticBezierSegment
+DRIT.Xps.Model.Graphics.XpsPolyQuadraticBezierSegment.Points.get -> System.Collections.Generic.IReadOnlyList<DRIT.Xps.Model.Graphics.XpsPoint>!
+DRIT.Xps.Model.Graphics.XpsPolyQuadraticBezierSegment.Points.set -> void
+DRIT.Xps.Model.Graphics.XpsPolyQuadraticBezierSegment.XpsPolyQuadraticBezierSegment() -> void
+DRIT.Xps.Model.Graphics.XpsRadialGradientBrush
+DRIT.Xps.Model.Graphics.XpsRadialGradientBrush.Center.get -> DRIT.Xps.Model.Graphics.XpsPoint
+DRIT.Xps.Model.Graphics.XpsRadialGradientBrush.Center.set -> void
+DRIT.Xps.Model.Graphics.XpsRadialGradientBrush.GradientOrigin.get -> DRIT.Xps.Model.Graphics.XpsPoint
+DRIT.Xps.Model.Graphics.XpsRadialGradientBrush.GradientOrigin.set -> void
+DRIT.Xps.Model.Graphics.XpsRadialGradientBrush.RadiusX.get -> double
+DRIT.Xps.Model.Graphics.XpsRadialGradientBrush.RadiusX.set -> void
+DRIT.Xps.Model.Graphics.XpsRadialGradientBrush.RadiusY.get -> double
+DRIT.Xps.Model.Graphics.XpsRadialGradientBrush.RadiusY.set -> void
+DRIT.Xps.Model.Graphics.XpsRadialGradientBrush.XpsRadialGradientBrush() -> void
+DRIT.Xps.Model.Graphics.XpsRect
+DRIT.Xps.Model.Graphics.XpsRect.Bottom.get -> double
+DRIT.Xps.Model.Graphics.XpsRect.Equals(DRIT.Xps.Model.Graphics.XpsRect other) -> bool
+DRIT.Xps.Model.Graphics.XpsRect.Height.get -> double
+DRIT.Xps.Model.Graphics.XpsRect.Left.get -> double
+DRIT.Xps.Model.Graphics.XpsRect.Right.get -> double
+DRIT.Xps.Model.Graphics.XpsRect.Top.get -> double
+DRIT.Xps.Model.Graphics.XpsRect.Width.get -> double
+DRIT.Xps.Model.Graphics.XpsRect.XpsRect() -> void
+DRIT.Xps.Model.Graphics.XpsRect.XpsRect(double left, double top, double width, double height) -> void
+DRIT.Xps.Model.Graphics.XpsResourceDictionary
+DRIT.Xps.Model.Graphics.XpsResourceDictionary.Entries.get -> System.Collections.Generic.IDictionary<string!, object!>!
+DRIT.Xps.Model.Graphics.XpsResourceDictionary.RemoteEntries.get -> System.Collections.Generic.IDictionary<string!, object!>!
+DRIT.Xps.Model.Graphics.XpsResourceDictionary.Source.get -> string?
+DRIT.Xps.Model.Graphics.XpsResourceDictionary.Source.set -> void
+DRIT.Xps.Model.Graphics.XpsResourceDictionary.XpsResourceDictionary() -> void
+DRIT.Xps.Model.Graphics.XpsSize
+DRIT.Xps.Model.Graphics.XpsSize.Equals(DRIT.Xps.Model.Graphics.XpsSize other) -> bool
+DRIT.Xps.Model.Graphics.XpsSize.Height.get -> double
+DRIT.Xps.Model.Graphics.XpsSize.Width.get -> double
+DRIT.Xps.Model.Graphics.XpsSize.XpsSize() -> void
+DRIT.Xps.Model.Graphics.XpsSize.XpsSize(double width, double height) -> void
+DRIT.Xps.Model.Graphics.XpsSolidColorBrush
+DRIT.Xps.Model.Graphics.XpsSolidColorBrush.Color.get -> DRIT.Xps.Model.Graphics.XpsColor
+DRIT.Xps.Model.Graphics.XpsSolidColorBrush.Color.set -> void
+DRIT.Xps.Model.Graphics.XpsSolidColorBrush.XpsSolidColorBrush() -> void
+DRIT.Xps.Model.Graphics.XpsSpreadMethod
+DRIT.Xps.Model.Graphics.XpsSpreadMethod.Pad = 0 -> DRIT.Xps.Model.Graphics.XpsSpreadMethod
+DRIT.Xps.Model.Graphics.XpsSpreadMethod.Reflect = 1 -> DRIT.Xps.Model.Graphics.XpsSpreadMethod
+DRIT.Xps.Model.Graphics.XpsSpreadMethod.Repeat = 2 -> DRIT.Xps.Model.Graphics.XpsSpreadMethod
+DRIT.Xps.Model.Graphics.XpsStyleSimulations
+DRIT.Xps.Model.Graphics.XpsStyleSimulations.BoldItalicSimulation = DRIT.Xps.Model.Graphics.XpsStyleSimulations.ItalicSimulation | DRIT.Xps.Model.Graphics.XpsStyleSimulations.BoldSimulation -> DRIT.Xps.Model.Graphics.XpsStyleSimulations
+DRIT.Xps.Model.Graphics.XpsStyleSimulations.BoldSimulation = 2 -> DRIT.Xps.Model.Graphics.XpsStyleSimulations
+DRIT.Xps.Model.Graphics.XpsStyleSimulations.ItalicSimulation = 1 -> DRIT.Xps.Model.Graphics.XpsStyleSimulations
+DRIT.Xps.Model.Graphics.XpsStyleSimulations.None = 0 -> DRIT.Xps.Model.Graphics.XpsStyleSimulations
+DRIT.Xps.Model.Graphics.XpsSweepDirection
+DRIT.Xps.Model.Graphics.XpsSweepDirection.Clockwise = 0 -> DRIT.Xps.Model.Graphics.XpsSweepDirection
+DRIT.Xps.Model.Graphics.XpsSweepDirection.Counterclockwise = 1 -> DRIT.Xps.Model.Graphics.XpsSweepDirection
+DRIT.Xps.Model.Graphics.XpsTileMode
+DRIT.Xps.Model.Graphics.XpsTileMode.FlipX = 2 -> DRIT.Xps.Model.Graphics.XpsTileMode
+DRIT.Xps.Model.Graphics.XpsTileMode.FlipXY = 4 -> DRIT.Xps.Model.Graphics.XpsTileMode
+DRIT.Xps.Model.Graphics.XpsTileMode.FlipY = 3 -> DRIT.Xps.Model.Graphics.XpsTileMode
+DRIT.Xps.Model.Graphics.XpsTileMode.None = 0 -> DRIT.Xps.Model.Graphics.XpsTileMode
+DRIT.Xps.Model.Graphics.XpsTileMode.Tile = 1 -> DRIT.Xps.Model.Graphics.XpsTileMode
+DRIT.Xps.Model.Graphics.XpsTransform
+DRIT.Xps.Model.Graphics.XpsTransform.XpsTransform() -> void
+DRIT.Xps.Model.Graphics.XpsViewboxUnits
+DRIT.Xps.Model.Graphics.XpsViewboxUnits.Absolute = 0 -> DRIT.Xps.Model.Graphics.XpsViewboxUnits
+DRIT.Xps.Model.Graphics.XpsVisualBrush
+DRIT.Xps.Model.Graphics.XpsVisualBrush.TileMode.get -> DRIT.Xps.Model.Graphics.XpsTileMode
+DRIT.Xps.Model.Graphics.XpsVisualBrush.TileMode.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualBrush.Transform.get -> DRIT.Xps.Model.Graphics.XpsMatrixTransform?
+DRIT.Xps.Model.Graphics.XpsVisualBrush.Transform.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualBrush.Viewbox.get -> DRIT.Xps.Model.Graphics.XpsRect
+DRIT.Xps.Model.Graphics.XpsVisualBrush.Viewbox.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualBrush.ViewboxUnits.get -> DRIT.Xps.Model.Graphics.XpsViewboxUnits
+DRIT.Xps.Model.Graphics.XpsVisualBrush.ViewboxUnits.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualBrush.Viewport.get -> DRIT.Xps.Model.Graphics.XpsRect
+DRIT.Xps.Model.Graphics.XpsVisualBrush.Viewport.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualBrush.ViewportUnits.get -> DRIT.Xps.Model.Graphics.XpsBrushMappingMode
+DRIT.Xps.Model.Graphics.XpsVisualBrush.ViewportUnits.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualBrush.Visual.get -> DRIT.Xps.Model.Graphics.XpsVisualNode?
+DRIT.Xps.Model.Graphics.XpsVisualBrush.Visual.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualBrush.XpsVisualBrush() -> void
+DRIT.Xps.Model.Graphics.XpsVisualNode
+DRIT.Xps.Model.Graphics.XpsVisualNode.AutomationHelpText.get -> string?
+DRIT.Xps.Model.Graphics.XpsVisualNode.AutomationHelpText.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualNode.AutomationName.get -> string?
+DRIT.Xps.Model.Graphics.XpsVisualNode.AutomationName.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualNode.Clip.get -> DRIT.Xps.Model.Graphics.XpsPathGeometry?
+DRIT.Xps.Model.Graphics.XpsVisualNode.Clip.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualNode.Name.get -> string?
+DRIT.Xps.Model.Graphics.XpsVisualNode.Name.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualNode.NavigateUri.get -> string?
+DRIT.Xps.Model.Graphics.XpsVisualNode.NavigateUri.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualNode.Opacity.get -> double
+DRIT.Xps.Model.Graphics.XpsVisualNode.Opacity.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualNode.OpacityMask.get -> DRIT.Xps.Model.Graphics.XpsBrush?
+DRIT.Xps.Model.Graphics.XpsVisualNode.OpacityMask.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualNode.RenderTransform.get -> DRIT.Xps.Model.Graphics.XpsMatrixTransform?
+DRIT.Xps.Model.Graphics.XpsVisualNode.RenderTransform.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualNode.UseAliasedEdgeMode.get -> bool
+DRIT.Xps.Model.Graphics.XpsVisualNode.UseAliasedEdgeMode.set -> void
+DRIT.Xps.Model.Graphics.XpsVisualNode.XpsVisualNode() -> void
+DRIT.Xps.Model.XpsFixedDocument
+DRIT.Xps.Model.XpsFixedDocument.DocumentIndex.get -> int
+DRIT.Xps.Model.XpsFixedDocument.DocumentIndex.set -> void
+DRIT.Xps.Model.XpsFixedDocument.Pages.get -> System.Collections.Generic.IList<DRIT.Xps.Model.XpsFixedPage!>!
+DRIT.Xps.Model.XpsFixedDocument.PartUri.get -> string?
+DRIT.Xps.Model.XpsFixedDocument.PartUri.set -> void
+DRIT.Xps.Model.XpsFixedDocument.Relationships.get -> System.Collections.Generic.IList<DRIT.Xps.Model.XpsRelationship!>!
+DRIT.Xps.Model.XpsFixedDocument.XpsFixedDocument() -> void
+DRIT.Xps.Model.XpsFixedPage
+DRIT.Xps.Model.XpsFixedPage.Height.get -> double
+DRIT.Xps.Model.XpsFixedPage.Height.set -> void
+DRIT.Xps.Model.XpsFixedPage.Language.get -> string!
+DRIT.Xps.Model.XpsFixedPage.Language.set -> void
+DRIT.Xps.Model.XpsFixedPage.LinkTargets.get -> System.Collections.Generic.IList<string!>!
+DRIT.Xps.Model.XpsFixedPage.PageIndex.get -> int
+DRIT.Xps.Model.XpsFixedPage.PageIndex.set -> void
+DRIT.Xps.Model.XpsFixedPage.PartUri.get -> string?
+DRIT.Xps.Model.XpsFixedPage.PartUri.set -> void
+DRIT.Xps.Model.XpsFixedPage.RawXml.get -> string?
+DRIT.Xps.Model.XpsFixedPage.RawXml.set -> void
+DRIT.Xps.Model.XpsFixedPage.Relationships.get -> System.Collections.Generic.IList<DRIT.Xps.Model.XpsRelationship!>!
+DRIT.Xps.Model.XpsFixedPage.Width.get -> double
+DRIT.Xps.Model.XpsFixedPage.Width.set -> void
+DRIT.Xps.Model.XpsFixedPage.XpsFixedPage() -> void
+DRIT.Xps.Model.XpsFormat
+DRIT.Xps.Model.XpsFormat.OpenXps = 1 -> DRIT.Xps.Model.XpsFormat
+DRIT.Xps.Model.XpsFormat.Xps = 0 -> DRIT.Xps.Model.XpsFormat
+DRIT.Xps.Model.XpsPackage
+DRIT.Xps.Model.XpsPackage.Diagnostics.get -> System.Collections.Generic.IList<string!>!
+DRIT.Xps.Model.XpsPackage.Documents.get -> System.Collections.Generic.IList<DRIT.Xps.Model.XpsFixedDocument!>!
+DRIT.Xps.Model.XpsPackage.Format.get -> DRIT.Xps.Model.XpsFormat
+DRIT.Xps.Model.XpsPackage.Format.set -> void
+DRIT.Xps.Model.XpsPackage.Issues.get -> System.Collections.Generic.IList<DRIT.Xps.Model.XpsReadIssue!>!
+DRIT.Xps.Model.XpsPackage.PartContentTypes.get -> System.Collections.Generic.IDictionary<string!, string!>!
+DRIT.Xps.Model.XpsPackage.PartRelationships.get -> System.Collections.Generic.IDictionary<string!, System.Collections.Generic.IList<DRIT.Xps.Model.XpsRelationship!>!>!
+DRIT.Xps.Model.XpsPackage.RootRelationships.get -> System.Collections.Generic.IList<DRIT.Xps.Model.XpsRelationship!>!
+DRIT.Xps.Model.XpsPackage.Save(string! path) -> void
+DRIT.Xps.Model.XpsPackage.Save(string! path, DRIT.Xps.Options.XpsWriteOptions! options) -> void
+DRIT.Xps.Model.XpsPackage.Save(System.IO.Stream! stream) -> void
+DRIT.Xps.Model.XpsPackage.Save(System.IO.Stream! stream, DRIT.Xps.Options.XpsWriteOptions! options) -> void
+DRIT.Xps.Model.XpsPackage.SequencePartUri.get -> string?
+DRIT.Xps.Model.XpsPackage.SequencePartUri.set -> void
+DRIT.Xps.Model.XpsPackage.SequenceRelationships.get -> System.Collections.Generic.IList<DRIT.Xps.Model.XpsRelationship!>!
+DRIT.Xps.Model.XpsPackage.UnknownParts.get -> System.Collections.Generic.IDictionary<string!, byte[]!>!
+DRIT.Xps.Model.XpsPackage.XpsPackage() -> void
+DRIT.Xps.Model.XpsReadIssue
+DRIT.Xps.Model.XpsReadIssue.Code.get -> string!
+DRIT.Xps.Model.XpsReadIssue.Message.get -> string!
+DRIT.Xps.Model.XpsReadIssue.PartUri.get -> string?
+DRIT.Xps.Model.XpsReadIssue.Severity.get -> DRIT.Xps.Validation.ValidationSeverity
+DRIT.Xps.Model.XpsReadIssue.XpsReadIssue(DRIT.Xps.Validation.ValidationSeverity severity, string! code, string? partUri, string! message) -> void
+DRIT.Xps.Model.XpsRelationship
+DRIT.Xps.Model.XpsRelationship.Id.get -> string!
+DRIT.Xps.Model.XpsRelationship.Id.set -> void
+DRIT.Xps.Model.XpsRelationship.RelationshipType.get -> string!
+DRIT.Xps.Model.XpsRelationship.RelationshipType.set -> void
+DRIT.Xps.Model.XpsRelationship.SourceUri.get -> string!
+DRIT.Xps.Model.XpsRelationship.SourceUri.set -> void
+DRIT.Xps.Model.XpsRelationship.TargetMode.get -> DRIT.Xps.Model.XpsTargetMode
+DRIT.Xps.Model.XpsRelationship.TargetMode.set -> void
+DRIT.Xps.Model.XpsRelationship.TargetUri.get -> string!
+DRIT.Xps.Model.XpsRelationship.TargetUri.set -> void
+DRIT.Xps.Model.XpsRelationship.XpsRelationship() -> void
+DRIT.Xps.Model.XpsTargetMode
+DRIT.Xps.Model.XpsTargetMode.External = 1 -> DRIT.Xps.Model.XpsTargetMode
+DRIT.Xps.Model.XpsTargetMode.Internal = 0 -> DRIT.Xps.Model.XpsTargetMode
+DRIT.Xps.Options.XpsReadOptions
+DRIT.Xps.Options.XpsReadOptions.MaxPartBytes.get -> long
+DRIT.Xps.Options.XpsReadOptions.MaxPartBytes.set -> void
+DRIT.Xps.Options.XpsReadOptions.MaxPartCount.get -> int
+DRIT.Xps.Options.XpsReadOptions.MaxPartCount.set -> void
+DRIT.Xps.Options.XpsReadOptions.MaxUncompressedPackageBytes.get -> long
+DRIT.Xps.Options.XpsReadOptions.MaxUncompressedPackageBytes.set -> void
+DRIT.Xps.Options.XpsReadOptions.PreserveUnknownParts.get -> bool
+DRIT.Xps.Options.XpsReadOptions.PreserveUnknownParts.set -> void
+DRIT.Xps.Options.XpsReadOptions.ThrowOnInvalidStructure.get -> bool
+DRIT.Xps.Options.XpsReadOptions.ThrowOnInvalidStructure.set -> void
+DRIT.Xps.Options.XpsReadOptions.ValidateRelationships.get -> bool
+DRIT.Xps.Options.XpsReadOptions.ValidateRelationships.set -> void
+DRIT.Xps.Options.XpsReadOptions.XpsReadOptions() -> void
+DRIT.Xps.Options.XpsWriteOptions
+DRIT.Xps.Options.XpsWriteOptions.AllowSignedPackageRewrite.get -> bool
+DRIT.Xps.Options.XpsWriteOptions.AllowSignedPackageRewrite.set -> void
+DRIT.Xps.Options.XpsWriteOptions.CompressionLevel.get -> System.IO.Compression.CompressionLevel
+DRIT.Xps.Options.XpsWriteOptions.CompressionLevel.set -> void
+DRIT.Xps.Options.XpsWriteOptions.DeterministicOutput.get -> bool
+DRIT.Xps.Options.XpsWriteOptions.DeterministicOutput.set -> void
+DRIT.Xps.Options.XpsWriteOptions.PreserveUnknownParts.get -> bool
+DRIT.Xps.Options.XpsWriteOptions.PreserveUnknownParts.set -> void
+DRIT.Xps.Options.XpsWriteOptions.PreventSignedPackageRewrite.get -> bool
+DRIT.Xps.Options.XpsWriteOptions.PreventSignedPackageRewrite.set -> void
+DRIT.Xps.Options.XpsWriteOptions.XpsWriteOptions() -> void
+DRIT.Xps.Serialization.GraphicsReader.XpsGraphicsReader
+DRIT.Xps.Serialization.GraphicsReader.XpsGraphicsReader.ReadFixedPage(DRIT.Xps.Model.XpsPackage! package, DRIT.Xps.Model.XpsFixedPage! page) -> DRIT.Xps.Serialization.GraphicsReader.XpsGraphicsReadResult!
+DRIT.Xps.Serialization.GraphicsReader.XpsGraphicsReader.ReadFixedPage(string! xml) -> DRIT.Xps.Serialization.GraphicsReader.XpsGraphicsReadResult!
+DRIT.Xps.Serialization.GraphicsReader.XpsGraphicsReader.ReadFixedPage(string! xml, DRIT.Xps.Serialization.GraphicsReader.XpsRemoteDictionaryLoader! loadRemoteDictionary) -> DRIT.Xps.Serialization.GraphicsReader.XpsGraphicsReadResult!
+DRIT.Xps.Serialization.GraphicsReader.XpsGraphicsReader.XpsGraphicsReader() -> void
+DRIT.Xps.Serialization.GraphicsReader.XpsGraphicsReadResult
+DRIT.Xps.Serialization.GraphicsReader.XpsGraphicsReadResult.Diagnostics.get -> System.Collections.Generic.IReadOnlyList<string!>!
+DRIT.Xps.Serialization.GraphicsReader.XpsGraphicsReadResult.Issues.get -> System.Collections.Generic.IReadOnlyList<DRIT.Xps.Validation.ValidationIssue!>!
+DRIT.Xps.Serialization.GraphicsReader.XpsGraphicsReadResult.Tree.get -> DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree!
+DRIT.Xps.Serialization.GraphicsReader.XpsRemoteDictionaryLoader
+DRIT.Xps.Serialization.GraphicsWriter.XpsGraphicsWriter
+DRIT.Xps.Serialization.GraphicsWriter.XpsGraphicsWriter.Validate(DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree! tree) -> System.Collections.Generic.IReadOnlyList<DRIT.Xps.Validation.ValidationIssue!>!
+DRIT.Xps.Serialization.GraphicsWriter.XpsGraphicsWriter.WriteFixedPage(DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree! tree) -> string!
+DRIT.Xps.Serialization.GraphicsWriter.XpsGraphicsWriter.XpsGraphicsWriter() -> void
+DRIT.Xps.Serialization.XpsPackageReader
+DRIT.Xps.Serialization.XpsPackageReader.Read(string! path) -> DRIT.Xps.Model.XpsPackage!
+DRIT.Xps.Serialization.XpsPackageReader.Read(string! path, DRIT.Xps.Options.XpsReadOptions! options) -> DRIT.Xps.Model.XpsPackage!
+DRIT.Xps.Serialization.XpsPackageReader.Read(System.IO.Stream! stream) -> DRIT.Xps.Model.XpsPackage!
+DRIT.Xps.Serialization.XpsPackageReader.Read(System.IO.Stream! stream, DRIT.Xps.Options.XpsReadOptions! options) -> DRIT.Xps.Model.XpsPackage!
+DRIT.Xps.Serialization.XpsPackageReader.XpsPackageReader() -> void
+DRIT.Xps.Serialization.XpsPackageWriter
+DRIT.Xps.Serialization.XpsPackageWriter.Write(DRIT.Xps.Model.XpsPackage! document, System.IO.Stream! output, DRIT.Xps.Options.XpsWriteOptions? options = null) -> void
+DRIT.Xps.Serialization.XpsPackageWriter.XpsPackageWriter() -> void
+DRIT.Xps.Validation.ValidationIssue
+DRIT.Xps.Validation.ValidationIssue.Code.get -> string!
+DRIT.Xps.Validation.ValidationIssue.Code.set -> void
+DRIT.Xps.Validation.ValidationIssue.Message.get -> string!
+DRIT.Xps.Validation.ValidationIssue.Message.set -> void
+DRIT.Xps.Validation.ValidationIssue.Severity.get -> DRIT.Xps.Validation.ValidationSeverity
+DRIT.Xps.Validation.ValidationIssue.Severity.set -> void
+DRIT.Xps.Validation.ValidationIssue.ValidationIssue() -> void
+DRIT.Xps.Validation.ValidationResult
+DRIT.Xps.Validation.ValidationResult.Issues.get -> System.Collections.Generic.IList<DRIT.Xps.Validation.ValidationIssue!>!
+DRIT.Xps.Validation.ValidationResult.IsValid.get -> bool
+DRIT.Xps.Validation.ValidationResult.ValidationResult() -> void
+DRIT.Xps.Validation.ValidationSeverity
+DRIT.Xps.Validation.ValidationSeverity.Error = 2 -> DRIT.Xps.Validation.ValidationSeverity
+DRIT.Xps.Validation.ValidationSeverity.Info = 0 -> DRIT.Xps.Validation.ValidationSeverity
+DRIT.Xps.Validation.ValidationSeverity.Warning = 1 -> DRIT.Xps.Validation.ValidationSeverity
+DRIT.Xps.Validation.XpsValidator
+DRIT.Xps.Validation.XpsValidator.Validate(DRIT.Xps.Model.XpsPackage! document) -> DRIT.Xps.Validation.ValidationResult!
+DRIT.Xps.Validation.XpsValidator.XpsValidator() -> void
+DRIT.Xps.XpsContentTypes
+DRIT.Xps.XpsPartPaths
+DRIT.Xps.XpsRelationshipTypes
+override DRIT.Xps.Model.Graphics.XpsColor.Equals(object? obj) -> bool
+override DRIT.Xps.Model.Graphics.XpsColor.GetHashCode() -> int
+override DRIT.Xps.Model.Graphics.XpsColor.ToString() -> string!
+override DRIT.Xps.Model.Graphics.XpsMatrix.Equals(object? obj) -> bool
+override DRIT.Xps.Model.Graphics.XpsMatrix.GetHashCode() -> int
+override DRIT.Xps.Model.Graphics.XpsMatrix.ToString() -> string!
+override DRIT.Xps.Model.Graphics.XpsPoint.Equals(object? obj) -> bool
+override DRIT.Xps.Model.Graphics.XpsPoint.GetHashCode() -> int
+override DRIT.Xps.Model.Graphics.XpsPoint.ToString() -> string!
+override DRIT.Xps.Model.Graphics.XpsRect.Equals(object? obj) -> bool
+override DRIT.Xps.Model.Graphics.XpsRect.GetHashCode() -> int
+override DRIT.Xps.Model.Graphics.XpsRect.ToString() -> string!
+override DRIT.Xps.Model.Graphics.XpsSize.Equals(object? obj) -> bool
+override DRIT.Xps.Model.Graphics.XpsSize.GetHashCode() -> int
+override DRIT.Xps.Model.Graphics.XpsSize.ToString() -> string!
+override DRIT.Xps.Model.XpsReadIssue.ToString() -> string!
+static DRIT.Xps.Model.Graphics.XpsColor.Black.get -> DRIT.Xps.Model.Graphics.XpsColor
+static DRIT.Xps.Model.Graphics.XpsColor.FromArgb(byte a, byte r, byte g, byte b) -> DRIT.Xps.Model.Graphics.XpsColor
+static DRIT.Xps.Model.Graphics.XpsColor.FromContext(string! profileUri, float alpha, System.Collections.Generic.IEnumerable<float>! channels) -> DRIT.Xps.Model.Graphics.XpsColor
+static DRIT.Xps.Model.Graphics.XpsColor.FromScRgb(float a, float r, float g, float b) -> DRIT.Xps.Model.Graphics.XpsColor
+static DRIT.Xps.Model.Graphics.XpsColor.FromSRgb(float a, float r, float g, float b) -> DRIT.Xps.Model.Graphics.XpsColor
+static DRIT.Xps.Model.Graphics.XpsColor.operator !=(DRIT.Xps.Model.Graphics.XpsColor left, DRIT.Xps.Model.Graphics.XpsColor right) -> bool
+static DRIT.Xps.Model.Graphics.XpsColor.operator ==(DRIT.Xps.Model.Graphics.XpsColor left, DRIT.Xps.Model.Graphics.XpsColor right) -> bool
+static DRIT.Xps.Model.Graphics.XpsMatrix.Identity.get -> DRIT.Xps.Model.Graphics.XpsMatrix
+static DRIT.Xps.Model.Graphics.XpsMatrix.operator !=(DRIT.Xps.Model.Graphics.XpsMatrix l, DRIT.Xps.Model.Graphics.XpsMatrix r) -> bool
+static DRIT.Xps.Model.Graphics.XpsMatrix.operator ==(DRIT.Xps.Model.Graphics.XpsMatrix l, DRIT.Xps.Model.Graphics.XpsMatrix r) -> bool
+static DRIT.Xps.Model.Graphics.XpsMatrixTransform.Identity.get -> DRIT.Xps.Model.Graphics.XpsMatrixTransform!
+static DRIT.Xps.Model.Graphics.XpsPoint.operator !=(DRIT.Xps.Model.Graphics.XpsPoint l, DRIT.Xps.Model.Graphics.XpsPoint r) -> bool
+static DRIT.Xps.Model.Graphics.XpsPoint.operator ==(DRIT.Xps.Model.Graphics.XpsPoint l, DRIT.Xps.Model.Graphics.XpsPoint r) -> bool
+static DRIT.Xps.Model.Graphics.XpsPoint.Zero.get -> DRIT.Xps.Model.Graphics.XpsPoint
+static DRIT.Xps.Model.Graphics.XpsRect.Empty.get -> DRIT.Xps.Model.Graphics.XpsRect
+static DRIT.Xps.Model.Graphics.XpsRect.operator !=(DRIT.Xps.Model.Graphics.XpsRect l, DRIT.Xps.Model.Graphics.XpsRect r) -> bool
+static DRIT.Xps.Model.Graphics.XpsRect.operator ==(DRIT.Xps.Model.Graphics.XpsRect l, DRIT.Xps.Model.Graphics.XpsRect r) -> bool
+static DRIT.Xps.Model.Graphics.XpsSize.operator !=(DRIT.Xps.Model.Graphics.XpsSize l, DRIT.Xps.Model.Graphics.XpsSize r) -> bool
+static DRIT.Xps.Model.Graphics.XpsSize.operator ==(DRIT.Xps.Model.Graphics.XpsSize l, DRIT.Xps.Model.Graphics.XpsSize r) -> bool
+static DRIT.Xps.Model.XpsPackage.Load(string! path) -> DRIT.Xps.Model.XpsPackage!
+static DRIT.Xps.Model.XpsPackage.Load(string! path, DRIT.Xps.Options.XpsReadOptions! options) -> DRIT.Xps.Model.XpsPackage!
+static DRIT.Xps.Model.XpsPackage.Load(System.IO.Stream! stream) -> DRIT.Xps.Model.XpsPackage!
+static DRIT.Xps.Model.XpsPackage.Load(System.IO.Stream! stream, DRIT.Xps.Options.XpsReadOptions! options) -> DRIT.Xps.Model.XpsPackage!
+static DRIT.Xps.XpsPartPaths.DocumentResource(int documentIndex, string! fileName) -> string!
+static DRIT.Xps.XpsPartPaths.FixedDocument(int documentIndex) -> string!
+static DRIT.Xps.XpsPartPaths.FixedDocumentSequence.get -> string!
+static DRIT.Xps.XpsPartPaths.FixedPage(int documentIndex, int pageIndex) -> string!
+virtual DRIT.Xps.Serialization.GraphicsReader.XpsRemoteDictionaryLoader.Invoke(string! source) -> string?
+DRIT.Xps.Serialization.GraphicsWriter.XpsGraphicsWriter.WriteFixedPage(DRIT.Xps.Model.Graphics.XpsFixedPageVisualTree! tree, DRIT.Xps.Model.XpsFormat format) -> string!
+DRIT.Xps.Model.XpsFontObfuscation
+DRIT.Xps.Model.Graphics.XpsGlyphIndexEntry
+DRIT.Xps.Model.Graphics.XpsGlyphIndices
+static DRIT.Xps.Model.XpsFontObfuscation.Deobfuscate(byte[]! data, string! partName) -> byte[]!
+static DRIT.Xps.Model.XpsFontObfuscation.Obfuscate(byte[]! data, string! partName) -> byte[]!
+static DRIT.Xps.Model.XpsFontObfuscation.HasKey(string! partName) -> bool
+static DRIT.Xps.Model.XpsFontObfuscation.TryDeobfuscate(byte[]! data, string! partName, out byte[]! font) -> bool
+DRIT.Xps.Model.XpsPackage.TryResolvePartName(string! uri, DRIT.Xps.Model.XpsFixedPage? relativeTo, out string! partName) -> bool
+DRIT.Xps.Model.XpsPackage.TryGetPartBytes(string! uri, DRIT.Xps.Model.XpsFixedPage? relativeTo, out byte[]! bytes) -> bool
+DRIT.Xps.Model.Graphics.XpsGlyphIndexEntry.XpsGlyphIndexEntry(int? glyphIndex = null, double? advanceWidth = null, double uOffset = 0, double vOffset = 0, int clusterCodeUnitCount = 1, int clusterGlyphCount = 1, int? flags = null) -> void
+DRIT.Xps.Model.Graphics.XpsGlyphIndexEntry.Flags.get -> int?
+DRIT.Xps.Model.Graphics.XpsGlyphIndices.Entries.get -> System.Collections.Generic.IReadOnlyList<DRIT.Xps.Model.Graphics.XpsGlyphIndexEntry!>!
+DRIT.Xps.Model.Graphics.XpsGlyphIndices.Errors.get -> System.Collections.Generic.IReadOnlyList<string!>!
+DRIT.Xps.Model.Graphics.XpsGlyphIndices.IsValid.get -> bool
+DRIT.Xps.Model.Graphics.XpsGlyphIndexEntry.ClusterGlyphCount.get -> int
+DRIT.Xps.Model.Graphics.XpsGlyphIndexEntry.GlyphIndex.get -> int?
+DRIT.Xps.Model.Graphics.XpsGlyphIndexEntry.ClusterCodeUnitCount.get -> int
+DRIT.Xps.Model.Graphics.XpsGlyphIndexEntry.VOffset.get -> double
+DRIT.Xps.Model.Graphics.XpsGlyphIndexEntry.UOffset.get -> double
+DRIT.Xps.Model.Graphics.XpsGlyphIndices.TotalCodeUnits.get -> long
+DRIT.Xps.Model.Graphics.XpsGlyphIndexEntry.AdvanceWidth.get -> double?
+static DRIT.Xps.Model.Graphics.XpsGlyphIndices.Parse(string? indices) -> DRIT.Xps.Model.Graphics.XpsGlyphIndices!
+static DRIT.Xps.Model.Graphics.XpsGlyphIndices.Format(System.Collections.Generic.IEnumerable<DRIT.Xps.Model.Graphics.XpsGlyphIndexEntry!>! entries) -> string!
+DRIT.Xps.Rendering.XpsImageSaveFormat
+DRIT.Xps.Rendering.XpsImageSaveFormat.Png = 0 -> DRIT.Xps.Rendering.XpsImageSaveFormat
+DRIT.Xps.Rendering.XpsImageSaveFormat.Bmp = 3 -> DRIT.Xps.Rendering.XpsImageSaveFormat
+DRIT.Xps.Rendering.XpsImageSaveFormat.Tiff = 2 -> DRIT.Xps.Rendering.XpsImageSaveFormat
+DRIT.Xps.Rendering.XpsImageSaveFormat.Jpeg = 1 -> DRIT.Xps.Rendering.XpsImageSaveFormat
+DRIT.Xps.Rendering.XpsImageSaveFormat.Gif = 4 -> DRIT.Xps.Rendering.XpsImageSaveFormat
+DRIT.Xps.Rendering.XpsPageBox.Page = 0 -> DRIT.Xps.Rendering.XpsPageBox
+DRIT.Xps.Rendering.XpsPageBox
+DRIT.Xps.Rendering.XpsPageBox.Content = 1 -> DRIT.Xps.Rendering.XpsPageBox
+DRIT.Xps.Rendering.XpsPageBox.Bleed = 2 -> DRIT.Xps.Rendering.XpsPageBox
+DRIT.Xps.Rendering.XpsRenderDiagnosticCodes
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.BrushNotDrawn = "BrushNotDrawn" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.PageIssue = "PageIssue" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.GlyphsNotDrawn = "GlyphsNotDrawn" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.OpacityMaskNotDrawn = "OpacityMaskNotDrawn" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.OpacityApproximated = "OpacityApproximated" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.BrushApproximated = "BrushApproximated" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.RasterFallback = "RasterFallback" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.EdgeModeIgnored = "EdgeModeIgnored" -> string!
+DRIT.Xps.Rendering.XpsImageSaveFormat.Svg = 5 -> DRIT.Xps.Rendering.XpsImageSaveFormat
+DRIT.Xps.Rendering.XpsImageSaveFormat.Emf = 6 -> DRIT.Xps.Rendering.XpsImageSaveFormat
+DRIT.Xps.Rendering.XpsImageSaveFormat.Wmf = 7 -> DRIT.Xps.Rendering.XpsImageSaveFormat
+DRIT.Xps.Rendering.XpsImageSaveOptions.RasterFallbackDpi.get -> int
+DRIT.Xps.Rendering.XpsImageSaveOptions.RasterFallbackDpi.set -> void
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.ColorNotDrawn = "ColorNotDrawn" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.StrokeApproximated = "StrokeApproximated" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.ElementSkipped = "ElementSkipped" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.BoxNotDefined = "BoxNotDefined" -> string!
+DRIT.Xps.Rendering.XpsImageSaveOptions
+DRIT.Xps.Rendering.XpsPackageRenderingExtensions
+DRIT.Xps.Rendering.XpsRenderDiagnostic
+const DRIT.Xps.Rendering.XpsImageSaveOptions.DefaultMaxPixels = 100000000 -> long
+DRIT.Xps.Rendering.XpsRenderDiagnostics
+DRIT.Xps.Rendering.XpsRenderDiagnostics.XpsRenderDiagnostics() -> void
+DRIT.Xps.Rendering.XpsRenderer
+DRIT.Xps.Rendering.XpsRenderer.XpsRenderer(DRIT.Xps.Model.XpsPackage! package) -> void
+DRIT.Xps.Rendering.XpsRenderer.PageCount.get -> int
+DRIT.Xps.Rendering.XpsRenderer.GetPageSize(int pageIndex) -> DRIT.Xps.Model.Graphics.XpsSize
+DRIT.Xps.Rendering.XpsImageSaveOptions.XpsImageSaveOptions(DRIT.Xps.Rendering.XpsImageSaveFormat format) -> void
+DRIT.Xps.Rendering.XpsImageSaveOptions.PageIndex.set -> void
+DRIT.Xps.Rendering.XpsImageSaveOptions.PageIndex.get -> int
+DRIT.Xps.Rendering.XpsImageSaveOptions.PageCount.set -> void
+DRIT.Xps.Rendering.XpsImageSaveOptions.Format.get -> DRIT.Xps.Rendering.XpsImageSaveFormat
+DRIT.Xps.Rendering.XpsImageSaveOptions.PageCount.get -> int
+DRIT.Xps.Rendering.XpsImageSaveOptions.Width.get -> int
+DRIT.Xps.Rendering.XpsImageSaveOptions.Dpi.get -> int
+DRIT.Xps.Rendering.XpsImageSaveOptions.Height.get -> int
+DRIT.Xps.Rendering.XpsImageSaveOptions.Width.set -> void
+DRIT.Xps.Rendering.XpsImageSaveOptions.TransparentBackground.get -> bool
+DRIT.Xps.Rendering.XpsImageSaveOptions.TransparentBackground.set -> void
+DRIT.Xps.Rendering.XpsImageSaveOptions.Dpi.set -> void
+DRIT.Xps.Rendering.XpsImageSaveOptions.JpegQuality.get -> int
+DRIT.Xps.Rendering.XpsImageSaveOptions.JpegQuality.set -> void
+DRIT.Xps.Rendering.XpsImageSaveOptions.PageBox.get -> DRIT.Xps.Rendering.XpsPageBox
+DRIT.Xps.Rendering.XpsImageSaveOptions.MaxPixels.get -> long
+DRIT.Xps.Rendering.XpsImageSaveOptions.PageBox.set -> void
+DRIT.Xps.Rendering.XpsImageSaveOptions.MaxPixels.set -> void
+DRIT.Xps.Rendering.XpsImageSaveOptions.Diagnostics.set -> void
+DRIT.Xps.Rendering.XpsImageSaveOptions.Diagnostics.get -> DRIT.Xps.Rendering.XpsRenderDiagnostics?
+DRIT.Xps.Rendering.XpsRenderer.RenderToImage(DRIT.Xps.Rendering.XpsImageSaveOptions! options) -> byte[]!
+DRIT.Xps.Rendering.XpsRenderer.SaveImage(System.IO.Stream! stream, DRIT.Xps.Rendering.XpsImageSaveOptions! options) -> void
+DRIT.Xps.Rendering.XpsImageSaveOptions.Height.set -> void
+DRIT.Xps.Rendering.XpsRenderer.SaveImage(string! path, DRIT.Xps.Rendering.XpsImageSaveOptions! options) -> void
+DRIT.Xps.Rendering.XpsRenderer.RenderToImageAsync(DRIT.Xps.Rendering.XpsImageSaveOptions! options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<byte[]!>!
+static DRIT.Xps.Rendering.XpsPackageRenderingExtensions.RenderToImage(this DRIT.Xps.Model.XpsPackage! package, DRIT.Xps.Rendering.XpsImageSaveOptions! options) -> byte[]!
+DRIT.Xps.Rendering.XpsRenderDiagnostic.Code.get -> string!
+DRIT.Xps.Rendering.XpsRenderDiagnostic.PageIndex.get -> int
+DRIT.Xps.Rendering.XpsRenderDiagnostics.Items.get -> System.Collections.Generic.IReadOnlyList<DRIT.Xps.Rendering.XpsRenderDiagnostic!>!
+DRIT.Xps.Rendering.XpsRenderDiagnostic.Count.get -> int
+DRIT.Xps.Rendering.XpsRenderDiagnostic.Message.get -> string!
+DRIT.Xps.Rendering.XpsRenderDiagnostics.Count.get -> int
+DRIT.Xps.Rendering.XpsRenderDiagnostics.Clear() -> void
+override DRIT.Xps.Rendering.XpsRenderDiagnostic.ToString() -> string!
+DRIT.Xps.Rendering.XpsRenderer.SaveImageAsync(System.IO.Stream! stream, DRIT.Xps.Rendering.XpsImageSaveOptions! options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+DRIT.Xps.Rendering.XpsRenderer.Render(DRIT.Drawing.Graphics! target, int pageIndex, DRIT.Drawing.Geometry.RectangleF destination, DRIT.Xps.Rendering.XpsRenderDiagnostics? diagnostics = null) -> void
+DRIT.Xps.Rendering.XpsRenderer.Dispose() -> void
+static DRIT.Xps.Rendering.XpsPackageRenderingExtensions.Save(this DRIT.Xps.Model.XpsPackage! package, System.IO.Stream! stream, DRIT.Xps.Rendering.XpsImageSaveOptions! options) -> void
+static DRIT.Xps.Rendering.XpsPackageRenderingExtensions.Save(this DRIT.Xps.Model.XpsPackage! package, string! path, DRIT.Xps.Rendering.XpsImageSaveOptions! options) -> void
+DRIT.Xps.Rendering.XpsImageSaveOptions.RenderText.get -> bool
+DRIT.Xps.Rendering.XpsImageSaveOptions.RenderText.set -> void
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.FontUnavailable = "FontUnavailable" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.GlyphMissing = "GlyphMissing" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.TextApproximated = "TextApproximated" -> string!
+DRIT.Xps.Rendering.XpsImageSaveOptions.RenderImages.get -> bool
+DRIT.Xps.Rendering.XpsImageSaveOptions.RenderImages.set -> void
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.ImageUnavailable = "ImageUnavailable" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.ImageApproximated = "ImageApproximated" -> string!
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.ColorApproximated = "ColorApproximated" -> string!
+DRIT.Xps.Rendering.Conversion.XpsConversionDiagnostic
+DRIT.Xps.Rendering.Conversion.XpsConversionDiagnostic.Code.get -> string!
+DRIT.Xps.Rendering.Conversion.XpsConversionDiagnostic.Count.get -> int
+DRIT.Xps.Rendering.Conversion.XpsConversionDiagnostic.Message.get -> string!
+DRIT.Xps.Rendering.Conversion.XpsConversionDiagnosticCodes
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions.Format.get -> DRIT.Xps.Model.XpsFormat
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions.Format.set -> void
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions.PageHeight.get -> double
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions.PageHeight.set -> void
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions.PageWidth.get -> double
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions.PageWidth.set -> void
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions.Profile.get -> DRIT.Xps.Rendering.Conversion.XpsMetafileProfile
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions.Profile.set -> void
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions.XpsMetafileImportOptions() -> void
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportResult
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportResult.Diagnostics.get -> System.Collections.Generic.IReadOnlyList<DRIT.Xps.Rendering.Conversion.XpsConversionDiagnostic!>!
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportResult.Package.get -> DRIT.Xps.Model.XpsPackage!
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportResult.PageHeight.get -> double
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportResult.PageWidth.get -> double
+DRIT.Xps.Rendering.Conversion.XpsMetafileImporter
+DRIT.Xps.Rendering.Conversion.XpsMetafileProfile
+DRIT.Xps.Rendering.Conversion.XpsMetafileProfile.Gdi = 0 -> DRIT.Xps.Rendering.Conversion.XpsMetafileProfile
+DRIT.Xps.Rendering.Conversion.XpsMetafileProfile.Office = 1 -> DRIT.Xps.Rendering.Conversion.XpsMetafileProfile
+const DRIT.Xps.Rendering.Conversion.XpsConversionDiagnosticCodes.BrushApproximated = "BrushApproximated" -> string!
+const DRIT.Xps.Rendering.Conversion.XpsConversionDiagnosticCodes.ClipApproximated = "ClipApproximated" -> string!
+const DRIT.Xps.Rendering.Conversion.XpsConversionDiagnosticCodes.ImageNotWritten = "ImageNotWritten" -> string!
+const DRIT.Xps.Rendering.Conversion.XpsConversionDiagnosticCodes.InvalidGeometrySkipped = "InvalidGeometrySkipped" -> string!
+const DRIT.Xps.Rendering.Conversion.XpsConversionDiagnosticCodes.LayerMaskNotWritten = "LayerMaskNotWritten" -> string!
+const DRIT.Xps.Rendering.Conversion.XpsConversionDiagnosticCodes.LineCapApproximated = "LineCapApproximated" -> string!
+const DRIT.Xps.Rendering.Conversion.XpsConversionDiagnosticCodes.NestingLimitReached = "NestingLimitReached" -> string!
+const DRIT.Xps.Rendering.Conversion.XpsConversionDiagnosticCodes.PenAlignmentIgnored = "PenAlignmentIgnored" -> string!
+const DRIT.Xps.Rendering.Conversion.XpsConversionDiagnosticCodes.PenTransformIgnored = "PenTransformIgnored" -> string!
+const DRIT.Xps.Rendering.Conversion.XpsConversionDiagnosticCodes.TextNotWritten = "TextNotWritten" -> string!
+override DRIT.Xps.Rendering.Conversion.XpsConversionDiagnostic.ToString() -> string!
+static DRIT.Xps.Rendering.Conversion.XpsMetafileImporter.Import(System.IO.Stream! metafile) -> DRIT.Xps.Rendering.Conversion.XpsMetafileImportResult!
+static DRIT.Xps.Rendering.Conversion.XpsMetafileImporter.Import(System.IO.Stream! metafile, DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions? options) -> DRIT.Xps.Rendering.Conversion.XpsMetafileImportResult!
+static DRIT.Xps.Rendering.Conversion.XpsMetafileImporter.Import(byte[]! metafile) -> DRIT.Xps.Rendering.Conversion.XpsMetafileImportResult!
+static DRIT.Xps.Rendering.Conversion.XpsMetafileImporter.Import(byte[]! metafile, DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions? options) -> DRIT.Xps.Rendering.Conversion.XpsMetafileImportResult!
+static DRIT.Xps.Rendering.Conversion.XpsMetafileImporter.ImportFile(string! path) -> DRIT.Xps.Rendering.Conversion.XpsMetafileImportResult!
+static DRIT.Xps.Rendering.Conversion.XpsMetafileImporter.ImportFile(string! path, DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions? options) -> DRIT.Xps.Rendering.Conversion.XpsMetafileImportResult!
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions.Text.get -> DRIT.Xps.Rendering.Conversion.XpsMetafileTextMode
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions.Text.set -> void
+DRIT.Xps.Rendering.Conversion.XpsMetafileTextMode
+DRIT.Xps.Rendering.Conversion.XpsMetafileTextMode.Glyphs = 0 -> DRIT.Xps.Rendering.Conversion.XpsMetafileTextMode
+DRIT.Xps.Rendering.Conversion.XpsMetafileTextMode.Outlines = 1 -> DRIT.Xps.Rendering.Conversion.XpsMetafileTextMode
+const DRIT.Xps.Rendering.Conversion.XpsConversionDiagnosticCodes.TextWrittenAsOutlines = "TextWrittenAsOutlines" -> string!
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions.RasterOperations.get -> DRIT.Xps.Rendering.Conversion.XpsMetafileRasterMode
+DRIT.Xps.Rendering.Conversion.XpsMetafileImportOptions.RasterOperations.set -> void
+DRIT.Xps.Rendering.Conversion.XpsMetafileRasterMode
+DRIT.Xps.Rendering.Conversion.XpsMetafileRasterMode.Approximate = 0 -> DRIT.Xps.Rendering.Conversion.XpsMetafileRasterMode
+DRIT.Xps.Rendering.Conversion.XpsMetafileRasterMode.Flatten = 1 -> DRIT.Xps.Rendering.Conversion.XpsMetafileRasterMode
+const DRIT.Xps.Rendering.Conversion.XpsConversionDiagnosticCodes.RasterOperationsFlattened = "RasterOperationsFlattened" -> string!
+DRIT.Xps.Rendering.XpsImageSaveOptions.TextAsText.get -> bool
+DRIT.Xps.Rendering.XpsImageSaveOptions.TextAsText.set -> void
+const DRIT.Xps.Rendering.XpsRenderDiagnosticCodes.TextWrittenAsOutlines = "TextWrittenAsOutlines" -> string!
+DRIT.Xps.Rendering.XpsImageSaveOptions.EmfPlus.get -> bool
+DRIT.Xps.Rendering.XpsImageSaveOptions.EmfPlus.set -> void

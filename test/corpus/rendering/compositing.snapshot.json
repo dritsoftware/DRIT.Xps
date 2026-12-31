@@ -1,0 +1,8 @@
+{
+  "sample": "compositing.xps",
+  "category": "rendering",
+  "documents": 1,
+  "pages": 1,
+  "unknownParts": 3,
+  "expectedDiagnosticsContains": []
+}

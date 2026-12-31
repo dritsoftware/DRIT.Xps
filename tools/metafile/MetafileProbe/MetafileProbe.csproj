@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Plays the metafile corpus with GDI+ (System.Drawing, the oracle) and with DRIT.Drawing, side by side, to PNG files. Windows only. Not part of any build or pipeline. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <NoWarn>CA1416</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\..\DRIT.Drawing\DRIT.Drawing\DRIT.Drawing.csproj" />
+    <ProjectReference Include="..\..\..\DRIT.Xps\DRIT.Xps.csproj" />
+  </ItemGroup>
+
+</Project>

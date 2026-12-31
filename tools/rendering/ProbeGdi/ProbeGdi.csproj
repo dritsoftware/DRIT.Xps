@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The GDI+ oracle for EMF output (level D of the rendering plan): plays an .emf (or .wmf) through System.Drawing's own metafile player and writes a PNG, so that what our
+       writers produce can be checked against the player that Windows applications use. Windows only. Not part of any build or pipeline. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>

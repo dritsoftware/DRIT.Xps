@@ -1,0 +1,35 @@
+- name: Overview
+  href: index.md
+- name: Technical articles
+  items:
+    - name: Packages, documents and pages
+      href: handbook/packages.md
+    - name: Reading files you do not trust
+      href: handbook/untrusted-files.md
+    - name: Rendering pages
+      href: handbook/rendering.md
+    - name: Vector output (SVG, EMF, WMF)
+      href: handbook/VECTOR_OUTPUT.md
+    - name: Metafiles (EMF, EMF+, WMF)
+      href: handbook/metafiles.md
+    - name: The graphics layer (experimental)
+      href: handbook/graphics-layer.md
+    - name: The standard and conformance
+      href: handbook/STANDARD.md
+    - name: Graphics schema map
+      href: handbook/xps-graphics-xsd-map.md
+- name: Examples
+  href: examples/index.md
+  items:
+    - name: Packages
+      href: examples/Packages.md
+    - name: Validation
+      href: examples/Validation.md
+    - name: Rendering
+      href: examples/Rendering.md
+    - name: Metafiles
+      href: examples/Metafiles.md
+    - name: The graphics layer
+      href: examples/Graphics.md
+- name: API Reference
+  href: api/

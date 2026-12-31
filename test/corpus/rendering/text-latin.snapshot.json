@@ -1,0 +1,8 @@
+{
+  "sample": "text-latin.xps",
+  "category": "rendering",
+  "documents": 1,
+  "pages": 1,
+  "unknownParts": 1,
+  "expectedDiagnosticsContains": []
+}

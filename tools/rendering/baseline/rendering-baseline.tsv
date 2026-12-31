@@ -1,0 +1,19 @@
+id	page	width	height	mae	diff_pct	ink_ref	ink_ours	error	notes
+apache-poi_testPPT	1	800	600	0.263	0.091	0.834	0.819		
+apache-poi_testPPT	2	800	600	1.476	0.588	3.400	3.391		
+apache-poi_testPPT	3	800	600	1.013	0.363	1.873	1.922		
+fixedpage-edge_noninteger-size-page	1	800	600	0.000	0.000	0.000	0.000		PageIssuex1
+minimal_basic-single-page	1	800	1035	0.000	0.000	0.000	0.000		PageIssuex1
+multi-document_two-docs-three-pages	1	800	1035	0.000	0.000	0.000	0.000		PageIssuex1
+multi-document_two-docs-three-pages	2	800	1035	0.000	0.000	0.000	0.000		PageIssuex1
+multi-document_two-docs-three-pages	3	800	1035	0.000	0.000	0.000	0.000		PageIssuex1
+rendering_compositing	1	800	538	4.223	2.109	69.657	69.747		
+rendering_gradients	1	800	734	7.791	5.578	59.625	60.828		
+rendering_images-basic	1	800	533	2.408	0.314	57.979	57.565		
+rendering_images-tiles	1	800	533	5.853	4.557	43.825	43.488		
+rendering_paths-clips-transforms	1	800	600	0.345	0.211	23.334	23.281		
+rendering_paths-fills	1	800	600	0.218	0.069	30.503	30.516		
+rendering_paths-strokes	1	800	600	0.484	0.194	17.028	16.971		
+rendering_text-direction-style	1	800	533	1.543	0.526	3.706	3.805		
+rendering_text-latin	1	800	533	1.677	0.468	5.084	5.183		
+unknown-parts_with-custom-part	1	800	1035	0.000	0.000	0.000	0.000		PageIssuex1

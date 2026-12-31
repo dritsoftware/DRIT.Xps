@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\DRIT.Xps\DRIT.Xps.csproj" />
+  </ItemGroup>
+
+  <!-- the test font of the rendering tests (a box of known size): the contract draws a glyph of it -->
+  <ItemGroup>
+    <None Include="..\DRIT.Xps.Rendering.UnitTests\Fonts\XpsBox.ttf" Link="XpsBox.ttf" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+{
+  "sample": "noninteger-size-page.xps",
+  "category": "fixedpage-edge",
+  "documents": 1,
+  "pages": 1,
+  "firstPage": {
+    "width": 640.5,
+    "height": 480.25
+  },
+  "unknownParts": 0,
+  "expectedDiagnosticsContains": []
+}

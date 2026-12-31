@@ -1,0 +1,8 @@
+{
+  "sample": "two-docs-three-pages.xps",
+  "category": "multi-document",
+  "documents": 2,
+  "pages": 3,
+  "unknownParts": 0,
+  "expectedDiagnosticsContains": []
+}
